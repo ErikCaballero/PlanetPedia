@@ -2,7 +2,7 @@ window.CATEGORIES_DATA = {
   "categories": [
     {
       "id": "imperio",
-      "question": "Selecciona todas las especies que poseen un imperio",
+      "question": "Selecciona las especies que han formado o controlado un imperio",
       "difficulty": 1,
       "enabled": true
     },
@@ -38,7 +38,7 @@ window.CATEGORIES_DATA = {
     },
     {
       "id": "equilibrado",
-      "question": "Selecciona todas las especies consideradas equilibradas",
+      "question": "Selecciona las especies con sociedades o comportamientos equilibrados",
       "difficulty": 1,
       "enabled": true
     },
@@ -62,13 +62,13 @@ window.CATEGORIES_DATA = {
     },
     {
       "id": "grandes",
-      "question": "Selecciona todas las especies consideradas grandes (más de 2,3 metros de altura)",
+      "question": "Selecciona las especies que pueden superar los 2,3 metros de altura",
       "difficulty": 1,
       "enabled": true
     },
     {
       "id": "pequeños",
-      "question": "Selecciona todas las especies consideradas pequeñas",
+      "question": "Selecciona las especies pequeñas (aproximadamente 1,3 m o menos)",
       "difficulty": 1,
       "enabled": true
     },
@@ -84,6 +84,5 @@ window.CATEGORIES_DATA = {
       "difficulty": 1,
       "enabled": true
     }
-
   ]
-}
+};

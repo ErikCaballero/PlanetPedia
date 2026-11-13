@@ -2,6 +2,8 @@ const GAME_TIME = 60;
 
 const TOTAL_ROUNDS = 5;
 
+const SPECIES_PER_ROUND = 20;
+
 
 // =========================================
 // ELEMENTOS HTML
@@ -141,6 +143,10 @@ const finalScoreElement =
 let species = [];
 
 let categories = [];
+
+let roundSpecies = [];
+
+let previouslyShownSpecies = new Set();
 
 let currentCategory = null;
 
@@ -301,6 +307,9 @@ function startGame() {
   usedCategoryIds.clear();
 
 
+  previouslyShownSpecies.clear();
+
+
   selectedSpecies.clear();
 
 
@@ -406,6 +415,9 @@ function startRound() {
     currentCategory.question;
 
 
+  roundSpecies = chooseRoundSpecies();
+
+
   renderSpecies();
 
 
@@ -472,6 +484,24 @@ function getRoundCategory() {
 
 
 
+// Seleccionamos 20 especies de las 50 fichas disponibles para que
+// la partida sea jugable en 60 segundos. Priorizamos las que aún no
+// han aparecido y garantizamos respuestas acertadas en cada ronda.
+function chooseRoundSpecies() {
+  const matches = shuffle(species.filter(item => item.tags.includes(currentCategory.id)));
+  const nonMatches = shuffle(species.filter(item => !item.tags.includes(currentCategory.id)));
+  const prioritizeNew = items => items.sort((a, b) =>
+    Number(previouslyShownSpecies.has(a.id)) - Number(previouslyShownSpecies.has(b.id))
+  );
+  // Al menos un acierto y un máximo de siete, siempre con distractores.
+  const correct = prioritizeNew(matches).slice(0, Math.min(7, matches.length, SPECIES_PER_ROUND - 1));
+  const incorrect = prioritizeNew(nonMatches).slice(0, SPECIES_PER_ROUND - correct.length);
+  const result = shuffle([...correct, ...incorrect]);
+  result.forEach(item => previouslyShownSpecies.add(item.id));
+  return result;
+}
+
+
 // =========================================
 // MOSTRAR ESPECIES
 // =========================================
@@ -484,7 +514,7 @@ function renderSpecies() {
 
   const shuffledSpecies =
     shuffle(
-      [...species]
+      [...roundSpecies]
     );
 
 
@@ -743,7 +773,7 @@ function finishRound() {
   const correctIds =
     new Set(
 
-      species
+      roundSpecies
 
         .filter(
           speciesItem => {

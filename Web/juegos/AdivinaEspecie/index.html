@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d17">
+  <meta name="description" content="Adivina la especie de PlanetPedia mediante pistas de comportamiento, historia y lore. Modos Normal y Contrarreloj.">
+  <title>Adivina la especie | PlanetPedia</title>
+  <link rel="stylesheet" href="../../plantilla.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="planetpedia-header"></div>
+  <script src="../../../components/header.js"></script>
+
+  <main class="guess-wrapper">
+    <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="../../Juegos.html">← Volver a Juegos</a><span>/</span><span>Adivina la especie</span></nav>
+
+    <section id="startScreen" class="screen intro-screen" aria-labelledby="gameTitle">
+      <div class="hero-mark" aria-hidden="true">?</div>
+      <p class="eyebrow">ARCHIVO XENOLÓGICO · EXPEDIENTES CLASIFICADOS</p>
+      <h1 id="gameTitle">¿Qué especie <span>soy?</span></h1>
+      <p class="intro-text">Las respuestas se esconden en la historia de PlanetPedia. Identifica a cada especie por sus costumbres, su pasado y sus relaciones con otras civilizaciones. El planeta natal y la apariencia solo aparecerán al final.</p>
+      <div class="rules-grid">
+        <div><strong>5</strong><span>Expedientes por partida</span></div>
+        <div><strong>6</strong><span>Pistas progresivas</span></div>
+        <div><strong>3</strong><span>Intentos por especie</span></div>
+      </div>
+      <h2 class="choose-title">Selecciona el modo de juego</h2>
+      <div class="mode-grid" role="group" aria-label="Modos de juego">
+        <button class="mode-card active" id="normalMode" type="button" aria-pressed="true">
+          <span class="mode-symbol" aria-hidden="true">✧</span><strong>Modo Normal</strong>
+          <small>Sin reloj. Piensa, investiga y descubre las pistas a tu ritmo.</small>
+          <span class="mode-tag">SIN LÍMITE DE TIEMPO</span>
+        </button>
+        <button class="mode-card" id="timedMode" type="button" aria-pressed="false">
+          <span class="mode-symbol" aria-hidden="true">◷</span><strong>Contrarreloj</strong>
+          <small>3 minutos en total para identificar las cinco especies.</small>
+          <span class="mode-tag">180 SEGUNDOS</span>
+        </button>
+      </div>
+      <p class="fineprint">Cada expediente se elige completamente al azar: una especie puede salir varias veces, incluso en la misma partida. Al revelar pistas ganas menos puntos.</p>
+      <button class="primary-btn start-btn" id="startButton" type="button">Comenzar investigación <span aria-hidden="true">→</span></button>
+      <p class="load-error" id="loadError" role="alert" hidden></p>
+      <section class="past-results" id="startHistory" aria-label="Estadísticas guardadas" hidden></section>
+    </section>
+
+    <section id="gameScreen" class="screen game-screen" aria-labelledby="playTitle" hidden>
+      <div class="game-top">
+        <div><p class="eyebrow">INVESTIGACIÓN EN CURSO</p><h1 id="playTitle">¿Qué especie soy?</h1></div>
+        <button class="text-btn" id="quitButton" type="button" title="Volver al menú y finalizar la partida">Salir de la partida</button>
+      </div>
+      <div class="scoreboard">
+        <div class="score-unit"><span>Expediente</span><strong><span id="roundValue">1</span> / 5</strong></div>
+        <div class="score-unit"><span>Puntuación</span><strong id="scoreValue">0</strong></div>
+        <div class="score-unit"><span>Posibles</span><strong id="possibleValue">100</strong></div>
+        <div class="score-unit" id="timeBox"><span id="timeLabel">Modo</span><strong id="timeValue">Normal</strong></div>
+      </div>
+      <div class="round-progress" aria-hidden="true"><div id="roundProgress"></div></div>
+      <div class="play-layout">
+        <section class="clue-panel" aria-labelledby="cluesHeading">
+          <div class="section-title"><p class="eyebrow">INFORMACIÓN DESBLOQUEADA</p><h2 id="cluesHeading">Pistas del expediente</h2></div>
+          <ol id="clueList" class="clue-list" aria-live="polite" aria-relevant="additions"></ol>
+          <div class="clue-controls"><p id="clueCount">Pista 1 de 6</p><button class="outline-btn" id="revealButton" type="button">Revelar otra pista <span aria-hidden="true">→</span></button></div>
+          <p class="hint-help">Orden: comportamiento → historia → cultura → relaciones → habilidades → origen.</p>
+        </section>
+        <section class="answer-panel" aria-labelledby="answerHeading">
+          <p class="eyebrow">TU HIPÓTESIS</p>
+          <h2 id="answerHeading">¿A quién describen?</h2>
+          <p class="answer-sub">Escribe el nombre. Se admiten artículos como «Los/Las» y tildes opcionales.</p>
+          <form id="answerForm" autocomplete="off">
+            <label for="answerInput" class="field-label">Nombre de la especie</label>
+            <input type="text" id="answerInput" maxlength="80" placeholder="Escribe aquí tu respuesta…" required spellcheck="false" autocapitalize="words">
+            <button type="submit" class="primary-btn">Comprobar respuesta</button>
+          </form>
+          <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+          <p class="attempt-counter">Intentos restantes: <strong id="attemptsValue">3</strong></p>
+          <div class="extra-options" id="optionsArea">
+            <div class="option-intro"><h3>¿No recuerdas el nombre?</h3><p>Tras revelar la cuarta pista puedes escoger entre cuatro opciones, con una penalización adicional de 15 puntos.</p></div>
+            <button class="outline-btn small-btn" id="unlockOptions" type="button" disabled>Desbloquear 4 opciones (−15 pts)</button>
+            <div class="options-grid" id="optionsGrid" hidden></div>
+          </div>
+          <button class="text-btn skip-btn" id="skipButton" type="button">No la sé · mostrar solución</button>
+        </section>
+      </div>
+      <section id="revealPanel" class="reveal-panel" aria-labelledby="revealHeading" hidden>
+        <div class="reveal-photo"><img id="revealImage" src="" alt="" loading="lazy"></div>
+        <div class="reveal-info"><p class="eyebrow" id="revealStatus">EXPEDIENTE RESUELTO</p><h2 id="revealHeading"></h2><p id="revealDescription"></p><p id="revealPoints" class="reveal-points"></p><a id="revealLink" href="#" target="_self" class="source-link">Consultar ficha en PlanetPedia ↗</a><button id="nextButton" type="button" class="primary-btn">Siguiente expediente →</button></div>
+      </section>
+    </section>
+
+    <section id="endScreen" class="screen end-screen" aria-labelledby="endHeading" hidden>
+      <p class="eyebrow">INFORME DE INVESTIGACIÓN</p>
+      <div class="hero-mark smaller" aria-hidden="true">✦</div>
+      <h1 id="endHeading">Partida terminada</h1>
+      <p id="endDescription" class="intro-text"></p>
+      <div class="end-stats" id="endStats"></div>
+      <h2>Resumen de expedientes</h2>
+      <ol id="endHistory" class="end-list"></ol>
+      <p class="record-message" id="recordMessage"></p>
+      <div class="end-actions"><button class="primary-btn" id="replayButton" type="button">Jugar otra partida</button><a class="outline-btn link-button" href="../../Juegos.html">Volver a Juegos</a></div>
+    </section>
+  </main>
+  <script src="../Gruposgame/species.js"></script>
+  <script src="pistas.js"></script>
+  <script src="game.js" defer></script>
+  <script src="../../../components/search.js" data-planetpedia-search></script>
+  <script src="../../../components/voiceController.js" data-planetpedia-voice></script>
+  <script src="../../../components/backToTop.js" data-planetpedia-back-to-top></script>
+</body>
+</html>
