@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Biblioteca de relatos de ciencia ficción ambientados en el universo PlanetPedia.">
+    <title>Historias | PlanetPedia</title>
+    <link rel="stylesheet" href="plantilla.css">
+    <link rel="stylesheet" href="historias/historias.css">
+</head>
+<body class="biblioteca">
+    <div id="planetpedia-header"></div>
+    <script src="../components/header.js"></script>
+
+    <main>
+        <section class="biblioteca-portada" aria-labelledby="biblioteca-titulo">
+            <div class="biblioteca-ancho">
+                <h1 id="biblioteca-titulo">Historias</h1>
+                <p>Relatos, novelas cortas y aventuras del universo PlanetPedia, contados por quienes se quedaron a vivir entre sus estrellas.</p>
+                <a href="#catalogo">Explorar la biblioteca ↓</a>
+            </div>
+        </section>
+
+        <section class="destacada biblioteca-ancho" aria-labelledby="destacada-titulo">
+            <img src="../Planetas/SapphireCrest/Sapphire crest.webp" alt="Sapphire Crest visto desde el espacio" width="1280" height="698">
+            <div>
+                <p class="biblioteca-etiqueta">Relato destacado · Misterio</p>
+                <h2 id="destacada-titulo">La campana bajo las raíces</h2>
+                <p>En Sapphire Crest, dos pueblos comparten una tregua y una estación de radio. Cuando la voz de una desaparecida atraviesa la estática, una reparadora ceruleana y un guardabosques orr descienden hasta el origen de la señal.</p>
+                <a class="biblioteca-accion" href="historias/HistoriaEjemplo.html">Comenzar a leer <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <section id="catalogo" class="biblioteca-ancho catalogo" aria-labelledby="catalogo-titulo">
+            <h2 id="catalogo-titulo">La colección</h2>
+            <form id="filtros-historias" class="catalogo-filtros" role="search" aria-label="Buscar en la colección" hidden>
+                <label>Buscar relatos <input type="search" name="consulta" placeholder="Título, protagonista…"></label>
+                <label>Género <select name="genero">
+                    <option value="">Todos los géneros</option>
+                    <option>Misterio</option>
+                    <option>Terror cósmico</option>
+                    <option>Orígenes</option>
+                    <option>Exploración</option>
+                </select></label>
+            </form>
+            <p id="catalogo-estado" role="status"></p>
+            <div class="catalogo-lista">
+                <!-- Duplica un article para añadir un relato. Actualiza data-genero,
+                     portada, título y ficha. Añade el género al select si es nuevo.
+                     Cuando se publique, cambia el estado y enlaza su página. -->
+                <article data-genero="Misterio">
+                    <img src="../Planetas/SapphireCrest/Sapphire crest.webp" alt="" width="1280" height="698" loading="lazy">
+                    <p class="biblioteca-etiqueta">Disponible · Misterio</p>
+                    <h3><a href="historias/HistoriaEjemplo.html">La campana bajo las raíces</a></h3>
+                    <p>Una señal imposible reabre una búsqueda en los bosques de Sapphire Crest.</p>
+                    <p class="catalogo-ficha">Protagonista: Neral · 7 min</p>
+                </article>
+                <article data-genero="Terror cósmico">
+                    <img src="amenazas/imgAmenazas/ColmenaCarmesi/MortigenoGuerrero.webp" alt="" loading="lazy">
+                    <p class="biblioteca-etiqueta">No disponible · Terror cósmico</p>
+                    <h3>Las voces de Martiria</h3>
+                    <p>Una operadora de rescate oye su propia voz en una colonia que lleva años en silencio.</p>
+                    <p class="catalogo-ficha">Protagonista: Ada Venn · 12 min previstos</p>
+                </article>
+                <article data-genero="Orígenes">
+                    <img src="../Especies alienigenas/AntiguosReptilianos/FlotaReptiliana.webp" alt="" loading="lazy">
+                    <p class="biblioteca-etiqueta">No disponible · Orígenes</p>
+                    <h3>El nombre del último puerto</h3>
+                    <p>Un cartógrafo del imperio reptiliano recibe mapas de puertos que nadie recuerda haber construido.</p>
+                    <p class="catalogo-ficha">Protagonista: Sarek · 16 min previstos</p>
+                </article>
+                <article data-genero="Exploración">
+                    <img src="../Planetas/SapphireCrest/Fauna/Aerocultis.webp" alt="" width="1698" height="926" loading="lazy">
+                    <p class="biblioteca-etiqueta">No disponible · Exploración</p>
+                    <h3>Por encima del bosque</h3>
+                    <p>Una piloto sigue la migración de los aerocultis hasta una cordillera ausente de las cartas de vuelo.</p>
+                    <p class="catalogo-ficha">Protagonista: Ilva · 9 min previstos</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>PlanetPedia · Historias</footer>
+    <script src="historias/catalogo.js"></script>
+    <script src="../components/backToTop.js" data-planetpedia-back-to-top></script>
+    <script src="../components/search.js" data-planetpedia-search></script>
+    <script src="../components/voiceController.js" data-planetpedia-voice></script>
+</body>
+</html>

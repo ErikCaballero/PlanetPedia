@@ -19,6 +19,7 @@
            tengan un tamaño visual uniforme.
     -->
 
+    <link rel="stylesheet" href="../plantilla.css">
     <style>
         :root {
             --bg-space: #0b0d17;
@@ -65,54 +66,10 @@
            NAVEGACIÓN
            ========================================================= */
 
-        header {
+        #planetpedia-header {
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(11, 13, 23, .86);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(79,251,223,.18);
-        }
-
-        .nav-container {
-            max-width: 1200px;
-            margin: auto;
-            min-height: 70px;
-            padding: 1rem 2rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 2rem;
-        }
-
-        .logo {
-            text-decoration: none;
-            color: var(--text-main);
-            font-weight: 800;
-            font-size: 1.35rem;
-            letter-spacing: 2px;
-        }
-
-        .logo span {
-            color: var(--accent-neon);
-        }
-
-        nav {
-            display: flex;
-            align-items: center;
-            gap: 1.4rem;
-        }
-
-        nav a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: .92rem;
-            transition: color .25s ease;
-        }
-
-        nav a:hover,
-        nav a.active {
-            color: var(--accent-neon);
         }
 
         /* =========================================================
@@ -330,6 +287,7 @@
            ========================================================= */
 
         .threat-nav {
+            display: block;
             position: sticky;
             top: 70px;
             z-index: 50;
@@ -608,14 +566,6 @@
            ========================================================= */
 
         @media (max-width: 900px) {
-            .nav-container {
-                padding: 1rem;
-            }
-
-            nav {
-                display: none;
-            }
-
             .threat-overview {
                 grid-template-columns: 1fr;
             }
@@ -693,24 +643,8 @@
 
 <body>
 
-    <!-- =========================================================
-         CABECERA
-         Si ya utilizas header.js en Planet Pedia, puedes sustituir
-         este bloque por tu componente habitual.
-         ========================================================= -->
-    <header>
-        <div class="nav-container">
-            <a href="../Amenazas.html" class="logo">PLANET<span>PEDIA</span></a>
-
-            <nav>
-                <a href="../Amenazas.html">Amenazas</a>
-                <a href="#historia">Historia</a>
-                <a href="#castas">Castas</a>
-                <a href="#capacidades">Capacidades</a>
-                <a href="#galeria">Galería</a>
-            </nav>
-        </div>
-    </header>
+    <div id="planetpedia-header"></div>
+    <script src="../../components/header.js"></script>
 
 
     <main class="page">
@@ -795,6 +729,7 @@
                 <li><a href="#historia">Historia</a></li>
                 <li><a href="#castas">Castas</a></li>
                 <li><a href="#capacidades">Capacidades</a></li>
+                <li><a href="#debilidades">Debilidades</a></li>
                 <li><a href="#organizacion">Organización</a></li>
                 <li><a href="#galeria">Galería</a></li>
             </ul>
@@ -1004,17 +939,18 @@
                     </p>
                 </article>
 
-                <article class="feature">
-                    <h3>04 · Debilidades</h3>
-                    <p>
-                        Si existen debilidades conocidas, documenta aquí la
-                        información correspondiente.
-                    </p>
-                </article>
-
             </div>
         </section>
 
+
+        <section class="lore-section" id="debilidades">
+            <div class="section-heading">
+                <h2>Debilidades</h2>
+            </div>
+            <div class="content-card">
+                <p>No se han documentado debilidades.</p>
+            </div>
+        </section>
 
         <!-- =====================================================
              ORGANIZACIÓN
@@ -1106,5 +1042,6 @@
         <p>&copy; 2026 Planet Pedia. Archivo de Lore del Universo en construcción.</p>
     </footer>
 
+    <script src="../../components/search.js" data-planetpedia-search></script>
 </body>
 </html>

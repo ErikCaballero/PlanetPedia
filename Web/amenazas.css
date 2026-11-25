@@ -320,6 +320,18 @@ body {
     letter-spacing: .8px;
 }
 
+.danger-1 {
+    color: #72e0ad;
+    border: 1px solid rgba(114,224,173,.45);
+    background: rgba(114,224,173,.08);
+}
+
+.danger-2 {
+    color: #7ccaff;
+    border: 1px solid rgba(124,202,255,.45);
+    background: rgba(124,202,255,.08);
+}
+
 .danger-3 {
     color: #f9d66a;
     border: 1px solid rgba(249,214,106,.45);

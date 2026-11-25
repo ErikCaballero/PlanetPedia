@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Un relato no canónico de misterio ambientado en Sapphire Crest.">
+    <title>La campana bajo las raíces | PlanetPedia</title>
+    <link rel="stylesheet" href="../plantilla.css">
+    <link rel="stylesheet" href="lectura.css">
+</head>
+<body class="lectura" data-tema="noche">
+    <div id="planetpedia-header"></div>
+    <script src="../../components/header.js"></script>
+    <progress class="lectura-progreso" max="100" value="0" aria-label="Progreso del relato" hidden></progress>
+
+    <main id="libro">
+        <div class="libro-portada">
+            <figure class="portada-arte">
+                <a href="../../Planetas/SapphireCrest/Sapphire crest.webp" data-ampliar>
+                    <img src="../../Planetas/SapphireCrest/Sapphire crest.webp" alt="Sapphire Crest visto desde el espacio" width="1280" height="698">
+                </a>
+            </figure>
+            <div class="portada-texto">
+                <a href="../Historias.html">← Biblioteca de Historias</a>
+                <p class="lectura-ficha">Misterio · 7 min · Relato no canónico</p>
+                <h1>La campana bajo las raíces</h1>
+                <p class="lectura-subtitulo">Un relato de Sapphire Crest</p>
+            </div>
+        </div>
+
+        <div class="lectura-herramientas" role="group" aria-label="Controles de lectura" hidden>
+            <button type="button" data-texto="-1" aria-label="Disminuir tamaño del texto">A−</button>
+            <button type="button" data-texto="1" aria-label="Aumentar tamaño del texto">A+</button>
+            <label>Tema <select id="lectura-tema">
+                <option value="noche">Nocturno</option>
+                <option value="claro">Claro</option>
+                <option value="sepia">Sepia</option>
+            </select></label>
+            <button type="button" id="lectura-inmersion" aria-pressed="false">Inmersión</button>
+            <button type="button" id="lectura-continuar" hidden>Retomar lectura</button>
+        </div>
+
+        <details class="lectura-indice">
+            <summary>Índice de capítulos</summary>
+            <!-- Enlaza aquí el id de cada capítulo. Para un relato corto, puedes quitar el índice. -->
+            <ol>
+                <li><a href="#la-frecuencia">La frecuencia de las seis</a></li>
+                <li><a href="#la-compuerta">El peso de una compuerta</a></li>
+                <li><a href="#la-lista">La lista de quienes vuelven</a></li>
+            </ol>
+        </details>
+
+        <article class="relato" aria-label="La campana bajo las raíces">
+            <!-- Crea un capítulo con section.capitulo, un id único y un h2.
+                 Añade cada párrafo en su propio p. Usa .capitular en el primero si lo deseas.
+                 Coloca las figuras entre párrafos. Cambia imagen-derecha por imagen-izquierda
+                 para alternar el lado. Puedes combinarla con imagen-pequena o imagen-grande.
+                 Para ampliar una ilustración, enlaza el WebP original y añade data-ampliar. -->
+            <section class="capitulo" id="la-frecuencia">
+                <h2><span>I</span>La frecuencia de las seis</h2>
+                <p class="capitular">La primera vez que la campana sonó debajo del bosque, Neral tenía las manos dentro de una radio. Sacó primero la izquierda, porque la derecha sostenía el hilo de cobre del que dependía la estación entera. Al otro lado de la ventana, la niebla de Sapphire Crest pasaba entre las secuoyas a la altura de los puentes. Ni siquiera se veía el poste donde los orrs dejaban la correspondencia para que nadie tuviera que llamar a una puerta ceruleana.</p>
+                <figure class="imagen-derecha imagen-grande">
+                    <a href="../../Planetas/SapphireCrest/Flora/Secuoyas Sapphire.webp" data-ampliar>
+                        <img src="../../Planetas/SapphireCrest/Flora/Secuoyas Sapphire.webp" alt="Bosque de secuoyas de Sapphire Crest" width="1698" height="926" loading="lazy">
+                    </a>
+                    <figcaption class="pie-imagen">Las secuoyas que rodean la estación.</figcaption>
+                </figure>
+                <p>El sonido se repitió. No venía de la torre. Subía por las patas de la mesa y hacía tintinear las arandelas que Neral guardaba en una taza. Después, el altavoz, todavía desconectado de la antena, reprodujo una respiración y tres palabras.</p>
+                <p>—Estoy aquí abajo.</p>
+                <p>Era la voz de su hermana. Hasta la pequeña vacilación antes de «abajo» era suya. Sila tartamudeaba cuando quería fingir que no tenía frío. Hacía nueve años que la habían dado por muerta, en la última crecida antes de que los consejos de los ceruleanos y los orrs se sentaran a negociar. Neral había pedido que en el acta pusieran «desaparecida». El escribiente había accedido con la condición de dejar un espacio en blanco para la fecha de cierre.</p>
+                <p>Se guardó la taza de arandelas en el bolsillo del abrigo y salió a buscar a Bor, el guardabosques del otro lado del puente. Lo encontró cambiando las tablas que cedían bajo su peso. Cada vez que retiraba una, la marcaba en el canto con una raya. Luego la apilaba junto a las demás, por orden, para que quien viniera después supiera cuántos pasos había dado sobre madera podrida.</p>
+                <p>—La campana de aviso estaba en la galería del río —dijo Bor al escucharla—. La tapiamos durante la guerra. Mi padre bajó con la última cuadrilla.</p>
+                <p>—Entonces conoces la entrada.</p>
+                <p>—Conozco dos. La de arriba se cerró con una votación. La de abajo, con un derrumbe. ¿Cuál quieres que abra?</p>
+                <!-- Un hr.separador-escena marca un cambio de escena dentro del capítulo. -->
+                <hr class="separador-escena">
+                <p>Al atardecer, el correo seguía en el poste. Bor había encontrado una cuerda, una lámpara y una llave con dos dientes limados. Neral llevaba la radio contra el pecho. Habían acordado decir que iban a medir el caudal, en caso de que alguien preguntara. No hubo nadie en el puente. Al pasar sobre la sexta tabla, ella vio por la ranura la luz que quedaba en el agua y se dio cuenta de que nunca había aprendido a distinguir un grito del ruido de un río.</p>
+                <p>Su hermana sí sabía. De niñas, cuando el agua tapaba el camino a casa, Sila se ponía dos dedos en la boca y silbaba entre una ola y la siguiente. Así le enseñó a Neral a esperar el hueco. En el puente, la reparadora esperó. Cuando el río aflojó, llegó otra vez la campana. Bor alzó la lámpara. La oyó también.</p>
+            </section>
+
+            <section class="capitulo" id="la-compuerta">
+                <h2><span>II</span>El peso de una compuerta</h2>
+                <figure class="imagen-izquierda imagen-pequena imagen-organica" style="--silueta: url('../../Especies alienigenas/Orrs/Orr icono.webp')">
+                    <a href="../../Especies alienigenas/Orrs/Orr icono.webp" data-ampliar>
+                        <img src="../../Especies alienigenas/Orrs/Orr icono.webp" alt="Silueta de un orr" width="500" height="500" loading="lazy">
+                    </a>
+                </figure>
+                <p class="capitular">Bor tuvo que arrodillarse para entrar. Encajó la lámpara en una grieta y tendió la cuerda al ras del suelo para que Neral pudiera seguirla si la luz se apagaba. La galería olía a corteza recién abierta. Un extremo de la campana asomaba de una maraña de raíces, tan bajo que habría sido imposible hacerla oscilar. El badajo, en cambio, se movía. Un hilo tenso lo unía a una compuerta que temblaba con la corriente.</p>
+                <p>En la pared había nombres grabados en dos alfabetos. Bor los leyó en voz baja hasta alcanzar el de su padre. Al lado, en letra ceruleana, alguien había escrito «trajo mantas». Neral se acercó. Recordaba las discusiones sobre quién había ocupado la galería antes del cierre. En los planos de su pueblo figuraba como un puesto orr. En los planos de Bor, como un depósito ceruleano. Las mantas no aparecían en ninguno.</p>
+                <p>—Mi padre decía que durante la crecida todos los abrigos se secaban en la misma baranda —dijo Bor—. Yo pensaba que era una de esas cosas que se dicen para que un hijo deje de hacer preguntas.</p>
+                <figure class="imagen-derecha">
+                    <a href="../../Especies alienigenas/Orrs/Orr levantando roca.webp" data-ampliar>
+                        <img src="../../Especies alienigenas/Orrs/Orr levantando roca.webp" alt="Un orr sostiene una roca sobre los hombros" width="1254" height="1254" loading="lazy">
+                    </a>
+                    <figcaption class="pie-imagen">Para abrir paso, Bor se coloca bajo la piedra.</figcaption>
+                </figure>
+                <p>La radio volvió a respirar. Esta vez se oyó la frase entera. «Estoy aquí abajo, junto a los pequeños. Que nadie venga solo». Detrás de las palabras sonó un golpe metálico y luego otro. Neral miró la campana. El badajo permanecía quieto. La radio reproducía los golpes de una campana que había sonado mucho antes.</p>
+                <p>Siguió con los dedos el cable tendido entre las raíces hasta una grabadora sumergida a medias. La compuerta, al moverse, rozaba los contactos. Cada sacudida devolvía un poco de corriente al aparato. La campana que oían por el suelo pertenecía al presente. La que se colaba en la grabación, al día en que Sila se había quedado abajo. En el silencio entre las dos cabían nueve años.</p>
+                <p>—Vinimos por una persona —dijo Neral.</p>
+                <p>—Podemos salir con sus nombres.</p>
+                <p>Bor levantó la piedra que trababa la compuerta, pero al hacerlo el río se precipitó por el hueco a la altura de sus rodillas. Neral vio el tirón de la cuerda en su muñeca y se metió detrás de él. En el cuarto del otro lado había una mesa, cuatro platos y una funda encerada en el estante superior. La cogió sin abrirla. Sobre la mesa quedaba un plato pequeño boca abajo. Lo enderezó. Nunca supo por qué se había tomado el tiempo.</p>
+                <p>Volvieron a salir por la galería cuando ya no quedaba luz afuera. Bor tardó un rato en soltar la piedra. La corriente le había calado el abrigo y le costaba enderezar los dedos. Neral le ofreció la mano por el lado donde tenía fuerza. Subieron así hasta la sexta tabla.</p>
+            </section>
+
+            <section class="capitulo" id="la-lista">
+                <h2><span>III</span>La lista de quienes vuelven</h2>
+                <p class="capitular">Extendieron los papeles sobre la mesa de la estación. Contra las esquinas, Neral puso las arandelas de la taza. Había turnos de cocina, un inventario de mantas y una lista de los niños que habían dormido en la galería cuando el puente se vino abajo. Junto a cada nombre encontraron una fecha de salida. Todos los niños tenían una. Sila había escrito la del último con tinta tan diluida que hubo que acercar la página al cristal de la ventana.</p>
+                <!-- Una figure.imagen-completa ocupa todo el ancho de lectura.
+                     Usa imagen-centrada para una figura independiente más estrecha. -->
+                <figure class="imagen-completa">
+                    <a href="../universos/imgUniversos/AlianzaSapphireCrest.webp" data-ampliar>
+                        <img src="../universos/imgUniversos/AlianzaSapphireCrest.webp" alt="Ceruleanos y orrs reunidos en Sapphire Crest" width="1672" height="941" loading="lazy">
+                    </a>
+                    <figcaption class="pie-imagen">Convivencia entre ceruleanos y orrs en Sapphire Crest.</figcaption>
+                </figure>
+                <p>La grabación seguía unos segundos más allá de la frase que habían oído en el bosque. Neral hizo pasar el cable directamente a la radio. Oyó pasos, un arrastre de tela, la voz de un niño que pedía que no apagaran la lámpara. Sila le contestaba que la dejaría encendida. Lo dijo con impaciencia, como quien está cansada de repetir lo mismo. Esa impaciencia le devolvió a su hermana con más precisión que todos los retratos del funeral.</p>
+                <p>Entre los nombres de los niños, Bor reconoció a su prima. De la crecida, ella solo recordaba que alguien le había dado una manta que picaba. Iba a preguntarle al día siguiente por el plato pequeño. Quizá era el suyo. Quizá se acordara de qué habían comido, o de quién había tenido el cuidado de ponerlo boca abajo para que no le cayera encima el polvo.</p>
+                <hr class="separador-escena">
+                <p>A las seis, Neral terminó de soldar el hilo de cobre. Podía enviar la grabación a ambos consejos, pero antes llamó a la casa de la prima de Bor. La mujer escuchó el fragmento dos veces. La segunda pidió que retrocedieran solo hasta donde se oían los pasos. Después dijo que aquel niño que pedía luz era ella. Su voz todavía era aguda entonces. Nadie le había contado que alguien más hubiera vuelto a oírla.</p>
+                <p>Neral dejó la grabación a disposición de las familias y llevó una copia de la lista al correo. En la casilla de su hermana no puso fecha de cierre. Escribió el lugar donde habían encontrado su voz y, debajo, los nombres de quienes salieron de allí. Quedaba sitio en el margen para añadir lo que recordara la prima de Bor.</p>
+                <p>Había amanecido cuando regresó a la estación. Bor estaba en el puente, ajustando la última tabla. Una corriente de aire hacía vibrar el alambre entre las dos orillas. Neral se quedó a escucharlo un momento. Luego fue a preparar café para dos.</p>
+            </section>
+        </article>
+        <div class="lectura-final">
+            <a href="../Historias.html">← Volver a la biblioteca</a>
+        </div>
+    </main>
+
+    <dialog id="lectura-imagen" aria-label="Ilustración ampliada">
+        <button type="button" aria-label="Cerrar ilustración">Cerrar ×</button>
+        <img alt="">
+    </dialog>
+    <footer>PlanetPedia · Historias</footer>
+    <script src="lectura.js"></script>
+    <script src="../../components/backToTop.js" data-planetpedia-back-to-top></script>
+    <script src="../../components/search.js" data-planetpedia-search></script>
+    <script src="../../components/voiceController.js" data-planetpedia-voice></script>
+</body>
+</html>

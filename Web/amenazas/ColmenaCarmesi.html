@@ -4,29 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Colmena Carmesí | Planet Pedia</title>
+    <link rel="stylesheet" href="../plantilla.css">
     <link rel="stylesheet" href="amenazas.css">
 </head>
 
 <body>
 
-    <!-- =========================================================
-         CABECERA
-         Si ya utilizas header.js en Planet Pedia, puedes sustituir
-         este bloque por tu componente habitual.
-         ========================================================= -->
-    <header>
-        <div class="nav-container">
-            <a href="../Amenazas.html" class="logo">PLANET<span>PEDIA</span></a>
-
-            <nav>
-                <a href="../Amenazas.html">Amenazas</a>
-                <a href="#historia">Historia</a>
-                <a href="#castas">Castas</a>
-                <a href="#capacidades">Capacidades</a>
-                <a href="#galeria">Galería</a>
-            </nav>
-        </div>
-    </header>
+    <div id="planetpedia-header"></div>
+    <script src="../../components/header.js"></script>
 
 
     <main class="page">
@@ -111,6 +96,7 @@
                 <li><a href="#historia">Historia</a></li>
                 <li><a href="#castas">Castas</a></li>
                 <li><a href="#capacidades">Capacidades</a></li>
+                <li><a href="#debilidades">Debilidades</a></li>
                 <li><a href="#organizacion">Organización</a></li>
                 <li><a href="#galeria">Galería</a></li>
             </ul>
@@ -127,22 +113,9 @@
             </div>
 
             <div class="content-card">
-                <p>
-                    La Colmena Carmesí es una especie insectoide parásitoide
-                    caracterizada por su capacidad de expansión y conquista
-                    planetaria. Su sociedad se estructura alrededor de una
-                    jerarquía en cuya cúspide se encuentra la reina.
-                </p>
+                <p>La Colmena Carmesí es el nombre que se le puso a esta amenaza, los Mortígenos son las criaturas que forman parte de ella y son sin duda una amenaza a tener en cuenta pues un mortígeno cuenta con una coraza muy resistente y capaz de soportar golpes, disparos o incluso explosiones, además, estos seres son realmente rápidos, agresivos y mortales.</p>
 
-                <p>
-                    <!--
-                        ESCRIBE AQUÍ MÁS INFORMACIÓN SOBRE LA AMENAZA.
-                        Este párrafo es intencionadamente editable.
-                    -->
-                    Añade aquí información adicional sobre su apariencia,
-                    comportamiento, ciclo de vida, hábitat o cualquier otro
-                    aspecto que quieras documentar.
-                </p>
+                <p>Cuentan con pocas variantes, pero, no necesitan más para ser una amenaza grave pues, los mortígenos poseen una muy buena coordinación por parte de su reina, la cual puede coordinar a toda la colmena sin ninguna dificultad, esta reina es también una amenaza pues cuenta con una armadura más resistentes que la de los mortígenos comunes.</p>
             </div>
         </section>
 
@@ -162,12 +135,9 @@
                 <div class="lore-text content-card">
                     <div class="section-kicker">Origen</div>
                     <h3>El origen</h3>
-                    <p>Se dice que estos seres son naturales del planeta Martiria, por lo que este pobre planeta tuvo que sufrir</p>
+                    <p>El origen de esta raza es una triste historia, la historia de como un planeta colapsó por el apex de su cadena alimenticia, los Mortígenos empezaron a evolucionar para adaptarse a las poderosas criaturas que vivían en Martiria pero, esa evolución los convertiría no en supervivientes, si no en conquistadores absolutos de los territorios de su planeta, pues todas las criaturas cayeron ante el descumnal poder que poseía esta colmena, uno por uno cada depredador fue desapareciendo hasta ser ellos los últimos supervivientes de todos, unos auténticos destructores de toda vida.</p>
 
-                    <p>
-                        Puedes añadir tantos párrafos como necesites sin
-                        modificar el diseño.
-                    </p>
+                    <p>Con esto el planeta quedó totalmente dominado por estas criaturas aunque una raza parásita como lo es esta no se detendría ahí.</p>
                 </div>
 
                 <figure class="image-card">
@@ -222,17 +192,11 @@
                 <!-- CASTA 1 -->
                 <article class="entity-card">
                     <figure class="image-card">
-                        <img
-                            src="imgAmenazas/ColmenaCarmesi/MortigenoGuerrero.webp"
-                            alt="Casta de la Colmena Carmesí"
-                        >
-                        <figcaption>Imagen de la casta</figcaption>
+                        <img src="imgAmenazas/ColmenaCarmesi/MortigenoGuerrero.webp" alt="Casta de la Colmena Carmesí">
                     </figure>
-
                     <div class="entity-info">
                         <h3>Mortígeno Guerrero</h3>
-                        <p>
-                            La unidad más común, pues esta casta se encarga de funcionar como: Guerrero, trabajador, distracción o reconocimiento. Al contar con un gran número de ellos y ser genéticamente baratos son la primera línea en cualquier combate. Miden 2 metros de alto.
+                        <p>La unidad más común, pues esta casta se encarga de funcionar como: Guerrero, trabajador, distracción o reconocimiento. Al contar con un gran número de ellos y ser genéticamente baratos son la primera línea en cualquier combate. Miden 2 metros de alto.
                         </p>
                     </div>
                 </article>
@@ -243,14 +207,11 @@
                     <figure class="image-card">
 
                     <img src="imgAmenazas/ColmenaCarmesi/MortigenoVolador.webp" alt="Mortigeno Volador">
-                    <figcaption>Mortigeno Volador</figcaption>
                     </figure>
 
                     <div class="entity-info">
                         <h3>Mortigeno Volador</h3>
-                        <p>
-                            Una unidad voladora que está preparada para poder llegar a lugares que el resto no puede, garantizando que ningún enemigo pueda huir o esconderse de la Colmena Carmesí. Miden 2,5 metros de alto.
-                        </p>
+                        <p>Una unidad voladora que está preparada para poder llegar a lugares que el resto no puede, garantizando que ningún enemigo pueda huir o esconderse de la Colmena Carmesí. Miden 2,5 metros de alto.</p>
                     </div>
                 </article>
 
@@ -259,31 +220,33 @@
                 <article class="entity-card">
                     <figure class="image-card">
                     <img src="imgAmenazas/ColmenaCarmesi/MortigenoVoladorDisparador.webp" alt="Mortigeno Volador Disparador">
-                    <figcaption>Mortigeno Volador Disparador</figcaption>
                     </figure>
 
                     <div class="entity-info">
                         <h3>Unidad a distancia</h3>
-                        <p>
-                            Unidad a distancia que se encarga de reducir el número de enemigos en el campo de batalla mientras los guerreros hacen de distracción. Es el peligro "invisible" al que es mejor eliminar primero. Miden 3 metros de alto.
-                        </p>
+                        <p>Unidad a distancia que se encarga de reducir el número de enemigos en el campo de batalla mientras los guerreros hacen de distracción. Es el peligro "invisible" al que es mejor eliminar primero. Miden 3 metros de alto.</p>
                     </div>
                 </article>
 
                 <article class="entity-card">
                     <figure class="image-card">
                     <img src="imgAmenazas/ColmenaCarmesi/MortigenoColoso.webp" alt="Mortigeno Coloso">
-                    <figcaption>Mortigeno Coloso</figcaption>
                     </figure>
-
                     <div class="entity-info">
                         <h3>Mortigeno Coloso</h3>
-                        <p>
-                            La unidad "tanque" por excelencia, es una unidad que aguanta una grandísima cantidad de daño, son muy grandes y resistentes, pues miden al rededor de 25 metros de alto.
-                        </p>
+                        <p>La unidad "tanque" por excelencia, es una unidad que aguanta una grandísima cantidad de daño, son muy grandes y resistentes, pues miden al rededor de 25 metros de alto.</p>
                     </div>
                 </article>
                 
+                <article class="entity-card">
+                    <figure class="image-card">
+                    <img src="imgAmenazas/ColmenaCarmesi/Reina Mortigena.webp" alt="Reina Mortigena">
+                    </figure>
+                    <div class="entity-info">
+                        <h3>Reina Mortigeno</h3>
+                        <p>La reina mortigeno es una de las castas más peligrosas de la Colmena Carmesí. son grandes, rápidas, resistentes y fuertes, son las encargadas en poner los huevos y en .</p>
+                    </div>
+                </article>
             </div>
         </section>
 
@@ -322,17 +285,18 @@
                     </p>
                 </article>
 
-                <article class="feature">
-                    <h3>04 · Debilidades</h3>
-                    <p>
-                        Si existen debilidades conocidas, documenta aquí la
-                        información correspondiente.
-                    </p>
-                </article>
-
             </div>
         </section>
 
+
+        <section class="lore-section" id="debilidades">
+            <div class="section-heading">
+                <h2>Debilidades</h2>
+            </div>
+            <div class="content-card">
+                <p>No se han documentado debilidades.</p>
+            </div>
+        </section>
 
         <!-- =====================================================
              ORGANIZACIÓN
@@ -415,5 +379,6 @@
         <p>&copy; 2026 Planet Pedia. Archivo de Lore del Universo en construcción.</p>
     </footer>
 
+    <script src="../../components/search.js" data-planetpedia-search></script>
 </body>
 </html>

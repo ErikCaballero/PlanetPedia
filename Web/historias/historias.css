@@ -1,0 +1,103 @@
+.biblioteca {
+    --tinta-suave: #b8b6c2;
+    --cobre: #e8bd92;
+    background: var(--bg-space);
+}
+
+.biblioteca-ancho {
+    width: min(100% - 3rem, 72rem);
+    margin-inline: auto;
+}
+
+.biblioteca :is(h1, h2, h3, h3 a) {
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+.biblioteca-portada {
+    min-height: clamp(25rem, 57vw, 42rem);
+    display: grid;
+    align-items: end;
+    padding: 5rem 0 4rem;
+    background: linear-gradient(0deg, var(--bg-space) 0%, #0b0d1766 65%, #0b0d172b),
+        url("../../Planetas/SapphireCrest/Flora/Secuoyas Sapphire.webp") center 48% / cover;
+}
+
+.biblioteca-portada h1 {
+    font-size: clamp(4rem, 11vw, 9rem);
+    line-height: .95;
+    letter-spacing: -.055em;
+}
+
+.biblioteca-portada p {
+    max-width: 34rem;
+    margin: 1.4rem 0;
+    font-size: 1.15rem;
+    line-height: 1.65;
+}
+
+.biblioteca main a { color: var(--cobre); text-underline-offset: .25em; }
+.biblioteca main a:hover { color: var(--text-main); }
+
+.destacada {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1.5rem, 5vw, 4rem);
+    padding-block: 2rem 4rem;
+}
+
+.destacada img { width: 100%; height: auto; display: block; }
+.biblioteca h2 { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.03; }
+.destacada p:not(.biblioteca-etiqueta) { color: var(--tinta-suave); line-height: 1.7; margin: 1.2rem 0; }
+.biblioteca-etiqueta { color: var(--cobre); font-size: .76rem; text-transform: uppercase; letter-spacing: .12em; margin-bottom: .7rem; }
+
+.biblioteca-accion {
+    display: inline-flex;
+    gap: 1rem;
+    align-items: center;
+    padding: .7rem 0;
+    border-bottom: 1px solid currentColor;
+    text-decoration: none;
+}
+
+.catalogo { border-top: 1px solid #ffffff28; padding-block: 3rem 5rem; }
+.catalogo-filtros:not([hidden]) { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; margin: 1.5rem 0 .75rem; }
+.catalogo-filtros label { display: grid; gap: .4rem; color: var(--tinta-suave); }
+.catalogo-filtros input, .catalogo-filtros select {
+    color: var(--text-main);
+    background: var(--bg-card);
+    border: 1px solid #ffffff45;
+    border-radius: .2rem;
+    padding: .65rem;
+    font-size: 1rem;
+    max-width: 100%;
+}
+
+#catalogo-estado { color: var(--tinta-suave); margin-bottom: 1rem; }
+.catalogo-lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 1.5rem; margin-top: 1rem; }
+.catalogo-lista img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    filter: saturate(.78);
+    transition: filter .25s ease;
+}
+
+.catalogo-lista article:is(:hover, :focus-within) img { filter: saturate(1.12); }
+.catalogo-lista h3 { font-size: 1.65rem; line-height: 1.15; }
+.catalogo-lista article > p:not(.biblioteca-etiqueta) { color: var(--tinta-suave); line-height: 1.55; margin-top: .65rem; }
+.catalogo-ficha { font-size: .86rem; }
+.biblioteca a:focus-visible, .biblioteca :is(input, select):focus-visible { outline: 2px solid var(--cobre); outline-offset: 4px; }
+
+@media (max-width: 900px) { .catalogo-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 680px) { .destacada { grid-template-columns: 1fr; } }
+@media (max-width: 450px) {
+    .biblioteca-ancho { width: calc(100% - 2rem); }
+    .catalogo-lista { grid-template-columns: 1fr; }
+    .catalogo-lista img { aspect-ratio: 6 / 5; }
+}
+@media (prefers-reduced-motion: reduce) { .catalogo-lista img { transition: none; } }

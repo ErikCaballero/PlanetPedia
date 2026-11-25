@@ -11,56 +11,58 @@
     // independientemente de la profundidad de la página y también en GitHub Pages.
     const componentsUrl = new URL("./", script.src);
     const siteRootUrl = new URL("../", componentsUrl);
-    const headerUrl = new URL("header.html", componentsUrl);
+    placeholder.innerHTML = `
+<header>
+    <div class="nav-container">
+        <a class="logo" data-header-link="index.html" href="#">PLANET<span>PEDIA</span></a>
 
-    fetch(headerUrl)
-        .then(response => {
-            if (!response.ok) {
-                throw new Error(`HTTP ${response.status}`);
-            }
-            return response.text();
-        })
-        .then(html => {
-            placeholder.innerHTML = html;
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+        <label for="nav-toggle" class="menu-toggle" aria-label="Abrir menú">≡</label>
 
-            // Convierte los enlaces del header en URLs correctas desde la raíz
-            // del proyecto, incluso si GitHub Pages usa /nombre-repositorio/.
-            placeholder.querySelectorAll("[data-header-link]").forEach(link => {
-                link.href = new URL(link.dataset.headerLink, siteRootUrl).href;
-            });
+        <nav>
+            <a data-header-link="index.html" data-header-page="inicio" href="#">Inicio</a>
+            <a data-header-link="Web/Planetas.html" data-header-page="planetas" href="#">Planetas</a>
+            <a data-header-link="Web/Especies.html" data-header-page="especies" href="#">Especies</a>
+            <a data-header-link="Web/Personajes.html" data-header-page="personajes" href="#">Personajes</a>
+            <a data-header-link="Web/InformacionAdicional.html" data-header-page="linea-temporal" href="#">Información Adicional</a>
+            <a data-header-link="Web/Juegos.html" data-header-page="juegos" href="#">Juegos</a>
+        </nav>
+    </div>
+</header>
+    `;
 
-            // Marca automáticamente la sección activa.
-            const path = decodeURIComponent(window.location.pathname).toLowerCase();
-            let activePage = "inicio";
+    // Convierte los enlaces del header en URLs correctas desde la raíz
+    // del proyecto, incluso si GitHub Pages usa /nombre-repositorio/.
+    placeholder.querySelectorAll("[data-header-link]").forEach(link => {
+        link.href = new URL(link.dataset.headerLink, siteRootUrl).href;
+    });
 
-            if (path.includes("/web/planetas/") || path.endsWith("/web/planetas.html")) {
-                activePage = "planetas";
-            } else if (
-                path.includes("/web/razas/") ||
-                path.endsWith("/web/especies.html")
-            ) {
-                activePage = "especies";
-            } else if (
-                path.includes("/web/personajes/") ||
-                path.endsWith("/web/personajes.html")
-            ) {
-                activePage = "personajes";
-            } else if (path.includes("/web/universos/") || path.endsWith("/web/multiverso.html")) {
-                activePage = "multiverso";
-            } else if (path.endsWith("/web/lineatemporal.html")) {
-                activePage = "linea-temporal";
-            } else if (
-                path.includes("/web/juegos/") ||
-                path.endsWith("/web/juegos.html")
-            ) {
-                activePage = "juegos";
-            }
+    // Marca automáticamente la sección activa.
+    const path = decodeURIComponent(window.location.pathname).toLowerCase();
+    let activePage = "inicio";
 
-            placeholder.querySelectorAll("[data-header-page]").forEach(link => {
-                link.classList.toggle("active", link.dataset.headerPage === activePage);
-            });
-        })
-        .catch(error => {
-            console.error("PlanetPedia: error al cargar el header común:", error);
-        });
+    if (path.includes("/web/planetas/") || path.endsWith("/web/planetas.html")) {
+        activePage = "planetas";
+    } else if (
+        path.includes("/web/razas/") ||
+        path.endsWith("/web/especies.html")
+    ) {
+        activePage = "especies";
+    } else if (
+        path.includes("/web/personajes/") ||
+        path.endsWith("/web/personajes.html")
+    ) {
+        activePage = "personajes";
+    } else if (path.includes("/web/universos/") || path.endsWith("/web/multiverso.html")) {
+        activePage = "multiverso";
+    } else if (
+        path.includes("/web/juegos/") ||
+        path.endsWith("/web/juegos.html")
+    ) {
+        activePage = "juegos";
+    }
+
+    placeholder.querySelectorAll("[data-header-page]").forEach(link => {
+        link.classList.toggle("active", link.dataset.headerPage === activePage);
+    });
 })();
