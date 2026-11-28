@@ -24,7 +24,7 @@
             <a data-header-link="Web/Planetas.html" data-header-page="planetas" href="#">Planetas</a>
             <a data-header-link="Web/Especies.html" data-header-page="especies" href="#">Especies</a>
             <a data-header-link="Web/Personajes.html" data-header-page="personajes" href="#">Personajes</a>
-            <a data-header-link="Web/InformacionAdicional.html" data-header-page="linea-temporal" href="#">Información Adicional</a>
+            <!--<a data-header-link="Web/Historias.html" data-header-page="historias" href="#">Historias</a>-->
             <a data-header-link="Web/Juegos.html" data-header-page="juegos" href="#">Juegos</a>
         </nav>
     </div>
@@ -53,7 +53,9 @@
         path.endsWith("/web/personajes.html")
     ) {
         activePage = "personajes";
-    } else if (path.includes("/web/universos/") || path.endsWith("/web/multiverso.html")) {
+    } /*else if (path.includes("/web/historias/") || path.endsWith("/web/historias.html")) {
+        activePage = "historias";
+    }*/ else if (path.includes("/web/universos/") || path.endsWith("/web/multiverso.html")) {
         activePage = "multiverso";
     } else if (
         path.includes("/web/juegos/") ||
@@ -61,8 +63,12 @@
     ) {
         activePage = "juegos";
     }
-
+/*
     placeholder.querySelectorAll("[data-header-page]").forEach(link => {
-        link.classList.toggle("active", link.dataset.headerPage === activePage);
-    });
+        const active = link.dataset.headerPage === activePage;
+        link.classList.toggle("active", active);
+        if (active && activePage === "historias") {
+            link.setAttribute("aria-current", path.endsWith("/web/historias.html") ? "page" : "location");
+        }
+    });*/
 })();

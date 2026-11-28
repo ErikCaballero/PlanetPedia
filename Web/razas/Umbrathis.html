@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Expediente Umbrathis</title>
+    <link favicon rel="icon" type="image/webp" href="../../iconos/UmbrathiIcono.webp">
+    <link rel="stylesheet" href="../plantilla.css">
+    <link rel="stylesheet" href="especiesindiv.css">
+</head>
+
+<body>
+    <div id="planetpedia-header"></div>
+    <script src="../../components/header.js"></script>
+<div class="container">
+    <!-- Bloque superior: Imagen + Nombre + Características -->
+    <div class="top-section">
+        <div class="img-box">
+            <!-- Aquí irá tu imagen -->
+            <a href="../../Especies alienigenas/Umbrathis/Umbrathi.webp">
+                <img src="../../Especies alienigenas/Umbrathis/Umbrathi.webp" style="width:100%; height:100%; object-fit:cover;">
+            </a>
+        </div>
+        <div class="header-box">
+            <h1>Los Umbrathis</h1>
+            <h2>Características físicas</h2>
+            <p>Los Umbrathis son una raza con cabezas grandes y protuberancias parecidas a tentáculos en el rostro, tienen cuatro pequeños ojos de color amarillo y sin pelo. Su piel es de aspecto quitinoso y color blanco, tienen dos brazos acabados en cinco dedos y dos piernas acabadas e tres dedos.</p>
+            <p>Miden entre 1,65 y 2,10 metros de altura y pesan al rededor de 70 kilos.</p>
+            <h2>Planeta de origen</h2>
+            <p>Desconocido</p>
+            <h2>Idioma</h2>
+            <p><i>Umbriol</i></p>
+        </div>
+    </div>
+
+    <!-- Bloque inferior: Habilidades y otros -->
+    <div class="bottom-section">
+        <h2>Características sociales</h2>
+        <p>Los Umbrathis son una raza conquistadora y altamente peligrosa, por una razón, tienen una relación de simbiosis con otra raza, los Necrobiontes, la cual establecen una conexión psíquica en la cual la raza simbionte puede proteger al portador de un peligro que ni siquiera su portador conocía, pues los Necrobiontes son seres conscientes, no meras herramientas y esa conexión es la que los hace peligrosos, pues un Necrobionte puede adoptar varias formas y desempeñar varias funciones. Además de esta razón los Umbrathis son realmente capaces físicamente y su tecnología es bastante buena, lo que al juntar varios factores la convierten en una auténtica amenaza para cualquiera que se los cruce.</p>
+
+        <div class="foto1">
+            <div class="fotos-div1">
+            <a href="../../Especies alienigenas/Umbrathis/UmbrathiArma.webp">
+                <img src="../../Especies alienigenas/Umbrathis/UmbrathiArma.webp" alt="Umbrathi con Necrobionte" class="species-image">
+            </a>
+            <figcaption class="texto-fotos">Umbrathi con Necrobionte</figcaption>
+            </div>
+            <p>Los Necrobiontes cumplen muchísimas funciones, son seres que pueden alterar sus propios cuerpos para convertirse en múltiples armas, herramientas o incluso extensiones del cuerpo de su portador. No solo eso, si no que también son capaces de alterar su densidad haciendo sus cuerpos cuchillas afiladas capaces de atravesar metales o elásticas y maleables. Pueden convertirse en filosas armas cuerpo a cuerpo, armas contundentes, armas a distancia capaces de disparar púas, escudos, brazos extensibles entre muchas otras opciones, sin duda su especial conexión mental es una de sus habilidades más destacables.  </p>
+        </div>
+        <h2>Habilidades</h2>
+        <ul>
+            <li>Gran inteligencia</li>
+            <li>Gran astucia</li>
+            <li>Expertos en tecnología</li>
+            <li>Gran capacidad de análisis</li>
+            <li>Expertos en la creación de artefactos</li>
+        </ul>
+        <div class="container" data-especie="Umbrathis">
+        <!-- Botón para desplegar/ocultar estadísticas -->
+        <button type="button" class="btn-desplegar-stats" id="btnStats">
+            <span>Ver Estadísticas de la Especie</span>
+            <span class="flecha" id="flechaStats">▼</span>
+        </button>
+
+        <!-- Contenedor oculto por defecto mediante la clase 'oculto' -->
+        <div class="stats-container oculto" id="panelStats">
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Fuerza</span>
+                    <span class="stat-value" id="val-fuerza">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-fuerza"></div>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Agilidad</span>
+                    <span class="stat-value" id="val-agilidad">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-agilidad"></div>
+                </div>
+            </div>
+            
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Resistencia</span>
+                    <span class="stat-value" id="val-resistencia">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-resistencia"></div>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Velocidad</span>
+                    <span class="stat-value" id="val-velocidad">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-velocidad"></div>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Inteligencia</span>
+                    <span class="stat-value" id="val-inteligencia">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-inteligencia"></div>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Habilidades</span>
+                    <span class="stat-value" id="val-habilidad">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-habilidad"></div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <!-- Enlace al archivo JavaScript externo (Asegúrate de ajustar la ruta si es necesario) -->
+        <script src="Stats.js"></script>
+        <h2>Nivel de amenaza individual</h2>
+        <div class="contenedor-completo">
+            <div class="bloque-dificultad">
+            <div class="dificultad-barra" id="barra">
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+            </div>
+            <span id="texto-dificultad" class="texto-nivel"></span>
+            </div>
+            <img id="icono-dificultad" src="" alt="Icono">
+        </div>
+        <h2>Creencias</h2>
+        <p>Los Umbrathis adoran la tecnología, la innovación y el progreso tecnológico. Creen que tienen un don que deben de utilizar para ayudar a los más indefensos, cosa que hacen siempre que pueden, pero, no tienen dios de la tecnología.</p>
+        <h2>Jerarquía</h2>
+        <ul>
+            <li class="emperador">Gobernador</li>
+            <li>Grandes pensadores</li>
+            <li>Pensadores</li>
+            <li>Ciudadanos</li>
+        </ul>
+        <p>Los Umbrathis valoran la inteligencia y la creatividad y son características que buscan en un lider ellos deciden quiern es el líder, en base a unas votaciones escogiendo a los mejores candidatos para gobernar el planeta en base a su Coeficiente Intelectual y su aportación a la especie, además de que el Umbrathi elegido debe desear el cargo.</p>
+        <h2>Meganaves Karlikas</h2>
+        <p>Las meganaves Karlikas son las estructuras más conocidas creadas por los Umbrathis, debido a la frecuencia con la que se encuentran y la gran cantidad de servicios que se emplean en ellas, pues no solo son puntos de mantenimiento y compra de naves y tecnología, si no que también se puede residir en habitaciones durante el tiempo deseado, hay muchas tiendas de todo tipo pues estas meganaves son prácticamente ciudades flotantes.</p>
+        <div class="fotos-div1">
+            <a href="../../Especies alienigenas/Umbrathis/MeganavesUmbrathis.webp">
+                <img style="width:70%; height:100%;" src="../../Especies alienigenas/Umbrathis/MeganavesUmbrathis.webp" alt="Meganave Karlika" class="species-image">
+            </a>
+            <figcaption class="texto-fotos">Meganave Karlika</figcaption>
+        </div>
+        <h2>Historia</h2>
+        <h3>Comienzo</h3>
+        <p>Su comienzo fue bastante complicado según lo que dicen pues, al ser la única raza de su planeta y no contar con cuerpos capaces para la supervivencia las criaturas de su planeta eran un auténtico peligro.</p>
+        <h3>Los Exotrajes</h3>
+        <p>Hubo un avance que aumentó enormemente su productividad y su supervivencia, los exotrajes son armaduras que otorgan una fuerza y resistencia mejorada a su usuario además de que hay de varios tipos, pues algunos están más orientados al combate mientras que otros están orientados a trabajos como la minería, la tala o la construcción. Estos exotrajes sin duda marcaron un antes y un después, ya que a partir de este momento los Umbrathis se podían defender y podían realizar trabajos de campo con un mucho menor esfuerzo y con una mayor eficiencia. Estós exotrajes no están comercializados, por lo que son un producto reservado para los Umbrathis.</p>
+        <div class="fotos-div1">
+            <a href="../../Especies alienigenas/Umbrathis/ExotrajeUmbrathi.webp">
+                <img src="../../Especies alienigenas/Umbrathis/ExotrajeUmbrathi.webp" alt="Exotraje Umbrathi" class="species-image">
+            </a>
+            <figcaption class="texto-fotos">Exotraje Umbrathi</figcaption>
+        </div>
+        <h3>Espacio Exterior</h3>
+        <p>Tras crear las primeras naves y conseguir desbloquear el viaje espacial completamente los Umbrathis no se dedicaron tanto como otras especies inteligentes a desarrollar tecnología si no que se dedicaron más a lucrirse de su tecnología brindando a otras especies la opción de tener tecnología avanzada de esta manera. Los Umbrathis en esta fase descubrieron que no eran tan tecnológicamente avanzados como las especies de los <!-- WikiLinks --> <a href="Foxers.html" class="especie-link" data-tippy-content='<div class="wiki-popup"><img src="../../Especies alienigenas/Foxers/Los Foxers.webp"><div><strong>Los Foxers</strong><p>Pequeña raza de expertos en ingeniería y robótica, una raza muy avanzada e inteligente.</p></div></div>'>Foxers</a> han colaborado en algunas ocasiones desarrollando tecnología en conjunto para ellos mismos o para otros, como las armaduras de los Legionarios Galácticos en las cuales trabajaron para ayudar a desarrollarla.</p>
+        <div class="fotos-div1">
+            <a href="../../Especies alienigenas/Umbrathis/ArmaduraLegionariosGalacticos.webp">
+                <img src="../../Especies alienigenas/Umbrathis/ArmaduraLegionariosGalacticos.png" alt="Umbrathis y Foxers creando armadura de los Legionarios Galácticos" class="species-image">
+            </a>
+            <figcaption class="texto-fotos">Umbrathis y Foxers creando armadura de los Legionarios Galácticos</figcaption>
+        </div>
+    </div>
+</div>
+
+    <script src="../../components/search.js" data-planetpedia-search></script>
+    <script src="../../components/voiceController.js" data-planetpedia-voice></script>
+  <script src="../../components/backToTop.js" data-planetpedia-back-to-top></script>
+</body>
+<script src="especialidad.js"></script>
+<script src="https://unpkg.com/@popperjs/core@2"></script>
+<script src="https://unpkg.com/tippy.js@6"></script>
+<script src="wikilink.js"></script>
+<script src="dificultadvencer.js"></script>
+<script>
+    // Nivel de dificultad
+    actualizarDificultad(4);
+  </script>
+</html>

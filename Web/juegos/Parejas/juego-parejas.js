@@ -109,91 +109,101 @@ let totalPairs = 0;
 
 const availableImages = [
 
-    "../../../Especies alienigenas/Bazofios/Bazofio icono.webp",
+    "../../../iconos/Bazofio icono.webp",
 
-    "../../../Especies alienigenas/Foxers/Foxer icono.webp",
+    "../../../iconos/Foxer icono.webp",
 
-    "../../../Especies alienigenas/AracnoSephus/AracnoSephus icono.webp",
+    "../../../iconos/AracnoSephus icono.webp",
 
-    "../../../Especies alienigenas/Klagors/Klagor icono.webp",
+    "../../../iconos/Klagor icono.webp",
 
-    "../../../Especies alienigenas/Brinix/Brinix icono.webp",
+    "../../../iconos/Brinix icono.webp",
 
-    "../../../Especies alienigenas/Ceruleanos/Ceruleano icono.webp",
+    "../../../iconos/Ceruleano icono.webp",
 
-    "../../../Especies alienigenas/Garbilos/Garbilo icono.webp",
+    "../../../iconos/Garbilo icono.webp",
 
-    "../../../Especies alienigenas/Garguleans/Gargulean icono.webp",
+    "../../../iconos/Gargulean icono.webp",
 
-    "../../../Especies alienigenas/Gigantodones/Gigantodon icono.webp",
+    "../../../iconos/Gigantodon icono.webp",
 
-    "../../../Especies alienigenas/Invasores X/InvasoresX icono.webp",
+    "../../../iconos/InvasoresX icono.webp",
 
-    "../../../Especies alienigenas/Brainiac/Brainiac icono.webp",
+    "../../../iconos/Brainiac icono.webp",
 
-    "../../../Especies alienigenas/Kaelish/Kaelish icono.webp",
+    "../../../iconos/Kaelish icono.webp",
 
-    "../../../Especies alienigenas/Orrs/Orr icono.webp",
+    "../../../iconos/Orr icono.webp",
 
-    "../../../Especies alienigenas/Sharkinors/Sharkinor icono.webp",
+    "../../../iconos/Sharkinor icono.webp",
 
-    "../../../Especies alienigenas/Sterons/Steron icono.webp",
+    "../../../iconos/Steron icono.webp",
 
-    "../../../Especies alienigenas/Xelthorianos/Xel'thoriano icono.webp",
+    "../../../iconos/XelthorianoIcono.webp",
 
-    "../../../Especies alienigenas/Zornicos/Zornico icono.webp",
+    "../../../iconos/Zornico icono.webp",
 
-    "../../../Especies alienigenas/Ultramitas/Ultramita icono.webp",
+    "../../../iconos/Ultramita icono.webp",
 
-    "../../../Especies alienigenas/Varyths/Varyth icono.webp",
+    "../../../iconos/Varyth icono.webp",
 
-    "../../../Especies alienigenas/Velorians/Velorian icono.webp",
+    "../../../iconos/Velorian icono.webp",
 
-    "../../../Especies alienigenas/Tortanks/Tortank icono.webp",
+    "../../../iconos/Tortank icono.webp",
 
-    "../../../Especies alienigenas/Malerianos/Maleriano icono.webp",
+    "../../../iconos/Maleriano icono.webp",
 
-    "../../../Especies alienigenas/Grimoriums/Grimorium icono.webp",
+    "../../../iconos/Grimorium icono.webp",
 
-    "../../../Especies alienigenas/Thanatofos/Thanatofo icono.webp",
+    "../../../iconos/Thanatofo icono.webp",
 
-    "../../../Especies alienigenas/Friggits/Friggit icono.webp",
+    "../../../iconos/Friggit icono.webp",
 
-    "../../../Especies alienigenas/Grolux/Grolux icono.webp",
+    "../../../iconos/Grolux icono.webp",
 
-    "../../../Especies alienigenas/Xilvath/Xilvath icono.webp",
+    "../../../iconos/Xilvath icono.webp",
 
-    "../../../Especies alienigenas/Samyatis/Samyati icono.webp",
+    "../../../iconos/Samyati icono.webp",
 
-    "../../../Especies alienigenas/Hongers/Honger icono.webp",
+    "../../../iconos/Honger icono.webp",
 
-    "../../../Especies alienigenas/Bulinos/Bulino icono.webp",
+    "../../../iconos/Bulino icono.webp",
 
-    "../../../Especies alienigenas/Porvils/Porvil icono.webp",
+    "../../../iconos/Porvil icono.webp",
 
-    "../../../Especies alienigenas/Permians/Permian icono.webp",
+    "../../../iconos/Permian icono.webp",
 
-    "../../../Especies alienigenas/Thaldrins/Thaldrin icono.webp",
+    "../../../iconos/Thaldrin icono.webp",
 
-    "../../../Especies alienigenas/Grynthars/Grynthar icono.webp",
+    "../../../iconos/Grynthar icono.webp",
 
-    "../../../Especies alienigenas/Kothars/Kothar icono.webp",
+    "../../../iconos/Kothar icono.webp",
     
-    "../../../Especies alienigenas/Albirions/Albirion icono.webp",
+    "../../../iconos/Albirion icono.webp",
 
-    "../../../Especies alienigenas/Bulnaris/Bulnari icono.webp",
+    "../../../iconos/Bulnari icono.webp",
 
-    "../../../Especies alienigenas/Blukeys/Blukey icono.webp",
+    "../../../iconos/Blukey icono.webp",
 
-    "../../../Especies alienigenas/Syrilus/Syrilu icono.webp",
+    "../../../iconos/Syrilu icono.webp",
     
-    "../../../Especies alienigenas/Orakais/Orakai icono.webp",
+    "../../../iconos/Orakai icono.webp",
 
-    "../../../Especies alienigenas/LithoSanguineos/LithoSanguineo icono.webp",
+    "../../../iconos/LithoSanguineo icono.webp",
 
-    "../../../Especies alienigenas/Warhounds/Warhounds icono.webp",
+    "../../../iconos/Warhounds icono.webp",
 
-    "../../../Especies alienigenas/Drexales/Drexal icono.webp"
+    "../../../iconos/Drexal icono.webp",
+
+    "../../../iconos/AvathorsIcono.webp",
+
+    "../../../iconos/GerqunIcono.webp",
+
+    "../../../iconos/KarlikoIcono.webp",
+
+    "../../../iconos/UmbrathiIcono.webp",
+
+    "../../../iconos/Vorlak icono.webp"
 
 
 ];

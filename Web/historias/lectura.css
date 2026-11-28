@@ -1,0 +1,189 @@
+.lectura {
+    --papel: #11131d;
+    --tinta: #e6dfd4;
+    --tinta-secundaria: #bcb2a7;
+    --lectura-acento: #ecbe92;
+    --lectura-linea: #bcaa964d;
+    --tamano-relato: 20px;
+    background: var(--papel);
+    color: var(--tinta);
+    color-scheme: dark;
+}
+
+.lectura[data-tema="claro"] {
+    --papel: #faf8f3;
+    --tinta: #24232a;
+    --tinta-secundaria: #534c50;
+    --lectura-acento: #82431e;
+    --lectura-linea: #82431e50;
+    color-scheme: light;
+}
+
+.lectura[data-tema="sepia"] {
+    --papel: #efe1c6;
+    --tinta: #34271e;
+    --tinta-secundaria: #594332;
+    --lectura-acento: #783b1d;
+    --lectura-linea: #783b1d50;
+    color-scheme: light;
+}
+
+.lectura[data-inmersion] :is(#planetpedia-header, footer) { display: none; }
+.lectura-progreso {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 110;
+    width: 100%;
+    height: 3px;
+    appearance: none;
+    border: 0;
+    background: transparent;
+    pointer-events: none;
+}
+.lectura-progreso::-webkit-progress-bar { background: transparent; }
+.lectura-progreso::-webkit-progress-value { background: var(--lectura-acento); }
+.lectura-progreso::-moz-progress-bar { background: var(--lectura-acento); }
+
+.libro-portada {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: end;
+    min-height: clamp(25rem, 56vw, 41rem);
+}
+
+.portada-arte { position: absolute; inset: 0; z-index: -1; }
+.portada-arte :is(a, img) { display: block; width: 100%; height: 100%; }
+.portada-arte img { object-fit: cover; object-position: center 40%; }
+.portada-arte::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, var(--papel) 0%, color-mix(in srgb, var(--papel) 94%, transparent) 23%, transparent 75%);
+    pointer-events: none;
+}
+
+.portada-texto, .lectura-indice, .relato, .lectura-final, .lectura-herramientas {
+    width: min(100% - 3rem, 47rem);
+    margin-inline: auto;
+}
+.portada-texto { pointer-events: none; padding-block: 3rem 2rem; }
+.portada-texto a { pointer-events: auto; }
+.lectura main a { color: var(--lectura-acento); text-underline-offset: .24em; }
+.lectura :is(h1, .lectura-subtitulo, .capitulo h2, .capitulo h2 span, .capitulo p, .pie-imagen) {
+    font-family: Georgia, "Times New Roman", serif;
+}
+.lectura-ficha { margin: 1.25rem 0 .75rem; color: var(--tinta-secundaria); font-size: .8rem; letter-spacing: .11em; text-transform: uppercase; }
+.portada-texto h1 { font-size: clamp(2.8rem, 7vw, 6.5rem); letter-spacing: -.05em; line-height: .99; font-weight: 400; }
+.lectura-subtitulo { margin-top: .85rem; color: var(--tinta-secundaria); font-size: clamp(1.15rem, 3vw, 1.65rem); font-style: italic; }
+
+.lectura-herramientas:not([hidden]) {
+    position: sticky;
+    top: 3px;
+    z-index: 5;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .35rem .65rem;
+    border-block: 1px solid var(--lectura-linea);
+    background: var(--papel);
+    padding: .45rem 0;
+    font-size: .85rem;
+}
+.lectura-herramientas label { display: flex; align-items: center; gap: .4rem; }
+.lectura :is(button, select) { font: inherit; }
+.lectura-herramientas :is(button, select), #lectura-imagen button {
+    color: var(--tinta);
+    background: var(--papel);
+    border: 1px solid var(--lectura-linea);
+    border-radius: .2rem;
+    padding: .36rem .55rem;
+    min-height: 2rem;
+    cursor: pointer;
+}
+.lectura-herramientas button:disabled { opacity: .55; cursor: default; }
+.lectura-herramientas button[aria-pressed="true"] { color: var(--lectura-acento); border-color: currentColor; }
+.lectura :is(a, button, select, summary):focus-visible { outline: 2px solid var(--lectura-acento); outline-offset: 3px; }
+.lectura-indice { padding-block: 1rem; color: var(--tinta-secundaria); font-size: .94rem; }
+.lectura-indice summary { cursor: pointer; width: fit-content; }
+.lectura-indice ol { margin: .65rem 0 0 1.8rem; line-height: 1.8; }
+
+.capitulo {
+    display: flow-root;
+    margin-block: clamp(2.5rem, 8vw, 5rem);
+    scroll-margin-top: 8rem;
+}
+.capitulo h2 {
+    font-size: clamp(1.8rem, 5vw, 2.75rem);
+    font-weight: 400;
+    text-align: center;
+    line-height: 1.12;
+    margin-bottom: 1.65rem;
+}
+.capitulo h2 span { display: block; color: var(--lectura-acento); font-size: .58em; margin-bottom: .65rem; }
+.capitulo p {
+    font-size: var(--tamano-relato);
+    line-height: 1.75;
+    margin-bottom: .95em;
+    overflow-wrap: break-word;
+}
+.capitulo .capitular::first-letter {
+    float: left;
+    font-size: 3.4em;
+    line-height: .85;
+    color: var(--lectura-acento);
+    margin: .12em .11em 0 0;
+}
+
+.capitulo figure { --ancho-imagen: 36%; }
+.capitulo .imagen-pequena { --ancho-imagen: 23%; }
+.capitulo .imagen-grande { --ancho-imagen: 44%; }
+.capitulo figure a, .capitulo figure img { display: block; }
+.capitulo figure img { width: 100%; height: auto; }
+.libro-portada [data-ampliar], .relato [data-ampliar] { cursor: zoom-in; }
+.capitulo .imagen-izquierda { float: left; width: var(--ancho-imagen); margin: .3rem 1.5rem .9rem 0; }
+.capitulo .imagen-derecha { float: right; width: var(--ancho-imagen); margin: .3rem 0 .9rem 1.5rem; }
+.capitulo .imagen-organica {
+    /* Usa la misma URL en --silueta que en el img. Para un contorno fiel,
+       omite el pie de foto y sirve la página por HTTP(S), como GitHub Pages. */
+    shape-outside: var(--silueta, margin-box);
+    shape-image-threshold: .25;
+    shape-margin: .8rem;
+}
+.capitulo .imagen-centrada, .capitulo .imagen-completa {
+    clear: both;
+    float: none;
+    width: var(--ancho-imagen);
+    margin: 1.7rem auto;
+}
+.capitulo .imagen-completa { width: 100%; }
+.pie-imagen { margin-top: .55rem; color: var(--tinta-secundaria); font-size: .92rem; line-height: 1.45; font-style: italic; }
+.imagen-completa .pie-imagen, .imagen-centrada .pie-imagen { text-align: center; }
+.separador-escena { clear: both; border: 0; text-align: center; margin: 1.5rem 0; color: var(--lectura-acento); }
+.separador-escena::before { content: "◇ ⁕ ◇"; letter-spacing: .28em; }
+.lectura-final { text-align: center; border-top: 1px solid var(--lectura-linea); padding: 2rem 0 4rem; }
+
+#lectura-imagen {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: .65rem;
+    border: 1px solid var(--lectura-linea);
+    max-width: 96vw;
+    max-height: 94vh;
+    background: var(--papel);
+}
+#lectura-imagen[open] { display: grid; gap: .5rem; justify-items: end; }
+#lectura-imagen::backdrop { background: #080911dc; }
+#lectura-imagen img { display: block; max-width: 100%; max-height: calc(94vh - 4rem); object-fit: contain; }
+
+@media (max-width: 600px) {
+    .portada-texto, .lectura-indice, .relato, .lectura-final, .lectura-herramientas { width: calc(100% - 2rem); }
+    .capitulo :is(.imagen-izquierda, .imagen-derecha) {
+        float: none;
+        shape-outside: none;
+        width: min(calc(var(--ancho-imagen) * 2), 100%);
+        margin: 1.2rem auto;
+    }
+    .capitulo figure .pie-imagen { text-align: center; }
+}

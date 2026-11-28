@@ -110,6 +110,8 @@ def category_for(relative_path: str) -> str:
     p = relative_path.lower().replace("\\", "/")
     if "/universos/" in f"/{p}" or p.endswith("/multiverso.html"):
         return "Multiverso"
+    if p.startswith("web/historias/") or p == "web/historias.html":
+        return "Historias"
     if "/razas/" in f"/{p}" or p.endswith("/especies.html"):
         return "Especies"
     if "/planetas/" in f"/{p}" or p.endswith("/planetas.html"):
