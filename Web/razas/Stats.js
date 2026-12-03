@@ -251,6 +251,14 @@ const baseDatosEspecies = {
         inteligencia: 3,
         habilidad: 7
     },
+    Talkhors: {
+        fuerza: 5,
+        agilidad: 2,
+        resistencia: 6,
+        velocidad: 3,
+        inteligencia: 3,
+        habilidad: 2
+    },
     Tibutrones: {
         fuerza: 4,
         agilidad: 3,
@@ -258,6 +266,14 @@ const baseDatosEspecies = {
         velocidad: 3,
         inteligencia: 3,
         habilidad: 2
+    },
+    Terrahumanos: {
+        fuerza: 3,
+        agilidad: 5,
+        resistencia: 4,
+        velocidad: 3,
+        inteligencia: 6,
+        habilidad: 0
     },
     Thaldrins: {
         fuerza: 1,

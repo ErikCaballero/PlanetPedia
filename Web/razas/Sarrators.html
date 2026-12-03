@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Expediente Sarrator</title>
+    <link favicon rel="icon" type="image/webp" href="../../iconos/SarratorsIcono.webp">
+    <link rel="stylesheet" href="../plantilla.css">
+    <link rel="stylesheet" href="especiesindiv.css">
+</head>
+
+<body>
+    <div id="planetpedia-header"></div>
+    <script src="../../components/header.js"></script>
+<div class="container">
+    <!-- Bloque superior: Imagen + Nombre + Características -->
+    <div class="top-section">
+        <div class="img-box">
+            <!-- Aquí irá tu imagen -->
+            <a href="../../Especies alienigenas/Sarrators/Sarrator.webp">
+                <img src="../../Especies alienigenas/Sarrators/Sarrator.webp" style="width:100%; height:100%; object-fit:cover;">
+            </a>
+        </div>
+        <div class="header-box">
+            <h1>Los Sarrators</h1>
+            <h2>Características físicas</h2>
+            <p>Los Sarrators son una raza humanoide de aspecto robusto e imponente, con cuerpos muy corpulentos y una musculatura extremadamente desarrollada. Su piel es de color azul oscuro y está cubierta de gruesas escamas de aspecto rugoso que actúan como una coraza natural, otorgándoles una gran resistencia física. Tienen dos ojos de color naranja intenso, una nariz achatada, una boca ancha y dos pequeñas orejas puntiagudas. En la parte superior de la cabeza cuentan con varias placas óseas que forman una especie de cresta natural, además de unas protuberancias alargadas que sobresalen de los laterales de su mandíbula.</p>
+            <p>Miden entre 2.4 y 3.2 metros y pesan al rededor de 120 kg.</p>
+            <p>Esperanza de vida: 170 años</p>
+            <h2>Planeta de origen</h2>
+            <p>Malia 3</p>
+            <h2>Idioma</h2>
+            <p><i>Sarrnoc</i></p>
+        </div>
+    </div>
+
+    <!-- Bloque inferior: Habilidades y otros -->
+    <div class="bottom-section">
+        <h2>Alimentación</h2>
+        <p>Omnívoro.</p>
+        <h2>Características sociales</h2>
+        <p>Los Sarrators son una raza soberana, una raza conquistadora físicamente superior, además de que no son intelectualmente deficientes, si no que son inteligentes y fuertes, lo cual los convierte en una amenaza para cualquier planeta libre, los Sarrators conquistan por mero placer de conquistarlo, aman la guerra y adoran doblegar a sus enemigos y no es difícil hacerlo para ellos, pues tienen una superioridad física muy notable respecto al resto de razas, pocas son las que pueden compararse a ellos.</p>
+        <div class="especializaciones">
+
+        <button class="especializaciones-btn" type="button">
+            <span>Áreas de especialización</span>
+            <span class="especializaciones-icono">+</span>
+        </button>
+
+        <div class="especializaciones-contenido">
+            <div class="especializaciones-grid">
+
+                <div class="especializacion">Ingeniería</div>
+                <div class="especializacion">Conquista</div>
+                <div class="especializacion">Guerra</div>
+            </div>
+        </div>
+
+    </div>
+        <div class="foto1">
+            <div class="fotos-div1">
+            <a href="../../Especies alienigenas/Sarrators/SarratorDrokun.webp">
+                <img src="../../Especies alienigenas/Sarrators/SarratorDrokun.webp" alt="Sarrator VS Drokun" class="species-image">
+            </a>
+            <figcaption class="texto-fotos">Sarrator VS Drokun</figcaption>
+            </div>
+            <p>A parte de a conquistar los Sarrators dedican mucho tiempo a encontrar rivales a la altura de su poder físico, han enfrentado a numerosos enemigos, entre ellos se encuentran sus enemigos favoritos, los <!-- WikiLinks --> <a href="Drokuns.html" class="especie-link" data-tippy-content='<div class="wiki-popup"><img src="../../Especies alienigenas/Drokuns/DrokunFurio.webp"><div><strong>Los Drokuns</strong><p>Una raza con la habilidad de poder aumentar de tamaño y mejorar su resistencia y fuerza hasta niveles desconocidos.</p></div></div>'>Drokuns</a> a los cuales aman enfrentarse pues físicamente tienen una fuerza muy parecida o incluso superior a la suya, lo que los hace tener que esforzarse para lograr la victoria en un enfrentamiento.</p>
+        </div>
+        <h2>Habilidades</h2>
+        <ul>
+            <li>Gran Inteligencia</li>
+            <li>Super fuerza</li>
+            <li>Super resistencia</li>
+        </ul>
+        <div class="container" data-especie="Sarrators">
+        <!-- Botón para desplegar/ocultar estadísticas -->
+        <button type="button" class="btn-desplegar-stats" id="btnStats">
+            <span>Ver Estadísticas de la Especie</span>
+            <span class="flecha" id="flechaStats">▼</span>
+        </button>
+
+        <!-- Contenedor oculto por defecto mediante la clase 'oculto' -->
+        <div class="stats-container oculto" id="panelStats">
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Fuerza</span>
+                    <span class="stat-value" id="val-fuerza">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-fuerza"></div>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Agilidad</span>
+                    <span class="stat-value" id="val-agilidad">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-agilidad"></div>
+                </div>
+            </div>
+            
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Resistencia</span>
+                    <span class="stat-value" id="val-resistencia">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-resistencia"></div>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Velocidad</span>
+                    <span class="stat-value" id="val-velocidad">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-velocidad"></div>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Inteligencia</span>
+                    <span class="stat-value" id="val-inteligencia">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-inteligencia"></div>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Habilidades</span>
+                    <span class="stat-value" id="val-habilidad">0/10</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-habilidad"></div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <!-- Enlace al archivo JavaScript externo (Asegúrate de ajustar la ruta si es necesario) -->
+        <script src="Stats.js"></script>
+        <h2>Nivel de amenaza individual</h2>
+        <div class="contenedor-completo">
+            <div class="bloque-dificultad">
+            <div class="dificultad-barra" id="barra">
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+            </div>
+            <span id="texto-dificultad" class="texto-nivel"></span>
+            </div>
+            <img id="icono-dificultad" src="" alt="Icono">
+        </div>
+        <h2>Creencias</h2>
+        <p>Los Sarrators no creen en ningún dios ni entidad, no le rezan a nadie, por su exceso de arrogancia y orgullo.</p>
+        <h2>Jerarquía</h2>
+        <ul>
+            <li class="emperador">Emperador</li>
+            <li>Líderes de pelotón</li>
+            <li>Capitanes</li>
+            <li>Soldados</li>
+            <li>Ciudadanos</li>
+        </ul>
+        <h2>Historia</h2>
+        <h3>El comienzo</h3>
+        <p>Su comienzo no fue difícil, pues debido a su gran fuerza y resistencia física podían lidiar con cualquier criatura de su planeta, además de que no enfermaban fácilemente debido a su gran poder. </p>
+        <h3>El espacio exterior</h3>
+        <p>Como esta raza fue la única de su planeta se consideraban a sí mismos los más poderosos de todos, por lo que cuando salieron al espacio y se encontraron con otras razas no dudaron en enfrentar a todo lo que encontraron, pero, no había resistencia por su superioridad física, llegaron a conquistar 8 planetas en total.</p>
+        <h3>Un oponente superior</h3>
+        <p>Su planeta natal sufrió un intento de conquista de un imperio que no parecia haberse esforzado en ese intento, al ver eso, los Sarrator replegaron a todo su ejército a su planeta por si volvían a intentar conquistarlos y así fue, el imperio de los <!-- WikiLinks --> <a href="Invasores X.html" class="especie-link" data-tippy-content='<div class="wiki-popup"><img src="../../Especies alienigenas/Invasores X/Invasores X (1).webp"><div><strong>Los Invasores X</strong><p>Una raza de conquistadores avanzados que utilizaban a las especies conquistadas mejoradas por ellos para conquistar a otras.</p></div></div>'>Invasores X</a> fue el que se topó con ellos y para mala suerte de los Sarrator no se iban a dejar ganar, en aquella conquista los Sarrators perdieron su planeta y sintieron por primera vez lo que era enfrentar a un enemigo superior a ellos.</p>
+        <h3>Bajo las órdenes de un imperio superior</h3>
+        <p>Tras la conquista de su planeta los <!-- WikiLinks --> <a href="Invasores X.html" class="especie-link" data-tippy-content='<div class="wiki-popup"><img src="../../Especies alienigenas/Invasores X/Invasores X (1).webp"><div><strong>Los Invasores X</strong><p>Una raza de conquistadores avanzados que utilizaban a las especies conquistadas mejoradas por ellos para conquistar a otras.</p></div></div>'>Invasores X</a> hicieron lo que acostumbraban hacer, experimentar con la nueva raza conquistada para convertirlos en armas y apostar una parte de su ejército en Malia 3 para garantizar su colaboración, haciendo que lo que podía ser un trauma para una especie fuese meramente rutinario para ellos. Kalkus era el líder del ejército de los Sarrators y los <!-- WikiLinks --> <a href="Invasores X.html" class="especie-link" data-tippy-content='<div class="wiki-popup"><img src="../../Especies alienigenas/Invasores X/Invasores X (1).webp"><div><strong>Los Invasores X</strong><p>Una raza de conquistadores avanzados que utilizaban a las especies conquistadas mejoradas por ellos para conquistar a otras.</p></div></div>'>Invasores X</a> lo convirtieron en un titán casi invencible que enfrentó a muchas razas y conquistó muchos planetas para sus conquistadores entre estos enfrentamientos se encontraba uno muy particular, se enfrentaron a la tierra y sus héroes, pero, perdieron y no solo ellos, pues la tierra consiguió lo que miles de millones deseaban, destruir a los <!-- WikiLinks --> <a href="Invasores X.html" class="especie-link" data-tippy-content='<div class="wiki-popup"><img src="../../Especies alienigenas/Invasores X/Invasores X (1).webp"><div><strong>Los Invasores X</strong><p>Una raza de conquistadores avanzados que utilizaban a las especies conquistadas mejoradas por ellos para conquistar a otras.</p></div></div>'>Invasores X</a>.</p>
+        <h3>Un nuevo comienzo</h3>
+        <p>Tras la caída de el imperio de los <!-- WikiLinks --> <a href="Invasores X.html" class="especie-link" data-tippy-content='<div class="wiki-popup"><img src="../../Especies alienigenas/Invasores X/Invasores X (1).webp"><div><strong>Los Invasores X</strong><p>Una raza de conquistadores avanzados que utilizaban a las especies conquistadas mejoradas por ellos para conquistar a otras.</p></div></div>'>Invasores X</a> el planeta Malia 3 fue liberado del yugo de sus invasores y después de sufrir tanto los Sarrators se plantearon si debían seguir conquistando a otros y llegaron a la conclusión de que la guerra era una de las cosas que más los motivaban por lo que no podían abandonarlo así que decidieron que continuarían con la conquista.</p>
+        <a href="../../Especies alienigenas/Sarrators/SarratorsExperimento.webp">
+        <img src="../../Especies alienigenas/Sarrators/SarratorsExperimento.webp" alt="Legionario Galáctico" class="species-image">
+        </a>
+        <figcaption class="texto-fotos">Sarrators</figcaption>
+    </div>
+</div>
+
+<script src="especialidad.js"></script>
+<script src="https://unpkg.com/@popperjs/core@2"></script>
+<script src="https://unpkg.com/tippy.js@6"></script>
+<script src="wikilink.js"></script>
+<script src="dificultadvencer.js"></script>
+<script>
+    // Nivel de dificultad
+    actualizarDificultad(3);
+  </script>
+    <script src="../../components/search.js" data-planetpedia-search></script>
+    <script src="../../components/voiceController.js" data-planetpedia-voice></script>
+  <script src="../../components/backToTop.js" data-planetpedia-back-to-top></script>
+</html>
