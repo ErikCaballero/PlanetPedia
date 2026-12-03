@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Expediente Necrobiontes</title>
+    <link favicon rel="icon" type="image/webp" href="../../iconos/UmbrathiIcono.webp">
+    <link rel="stylesheet" href="../plantilla.css">
+    <link rel="stylesheet" href="especiesindiv.css">
+    <style>
+        .stats-container.stats-variables .stat-bar-fill {
+            width: 15%;
+        }
+
+        .stats-container.stats-variables:not(.oculto) .stat-bar-fill {
+            animation: nivel-variable var(--duracion) ease-in-out var(--desfase) infinite alternate;
+        }
+
+        @keyframes nivel-variable {
+            from { width: 15%; }
+            to { width: 95%; }
+        }
+
+        .necrobionte-destacado {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            gap: 20px;
+            margin-top: 16px;
+            padding: clamp(12px, 3vw, 24px);
+            background: var(--bg-space);
+            border: 1px solid #333;
+            border-radius: 12px;
+        }
+
+        .necrobionte-destacado__imagen {
+            flex: 0 1 240px;
+            min-width: 0;
+            margin: 0;
+        }
+
+        .necrobionte-destacado__imagen img {
+            display: block;
+            width: 100%;
+            margin: 0;
+            border: 1px solid var(--accent-neon);
+            border-radius: 8px;
+        }
+
+        .necrobionte-destacado__imagen figcaption {
+            margin-top: 6px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .necrobionte-destacado__texto {
+            flex: 1 1 320px;
+            min-width: 0;
+        }
+
+        .necrobionte-destacado__texto h3 {
+            margin: 0 0 8px;
+        }
+
+        .necrobionte-destacado__texto p {
+            margin: 0;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="planetpedia-header"></div>
+    <script src="../../components/header.js"></script>
+<div class="container">
+    <!-- Bloque superior: Imagen + Nombre + Características -->
+    <div class="top-section">
+        <div class="img-box">
+            <!-- Aquí irá tu imagen -->
+            <a href="../../Especies alienigenas/Necrobiontes/Necrobionte.webp">
+                <img src="../../Especies alienigenas/Necrobiontes/Necrobionte.webp" style="width:100%; height:100%; object-fit:cover;">
+            </a>
+        </div>
+        <div class="header-box">
+            <h1>Los Necrobiontes</h1>
+            <h2>Características físicas</h2>
+            <p>Los Necrobiontes son una raza de organismos simbióticos amorfos de color principalmente negro cuya anatomía carece de una estructura física permanente. Poseen una biomasa altamente adaptable que les permite modificar voluntariamente su morfología, consistencia y propiedades físicas.</p>
+            <p>Son capaces de reorganizar sus tejidos biológicos, pasando de un estado viscoso, flexible y maleable a estructuras sólidas de una dureza y resistencia extraordinarias, incluso superiores a las de numerosos metales.</p>
+            <p>Su tamaño y peso es variable y desconocido.</p>
+            <p>Se desconoce su esperanza de vida.</p>
+            <h2>Planeta de origen</h2>
+            <p>Desconocido</p>
+            <h2>Idioma</h2>
+            <p><i>Umbriol</i></p>
+        </div>
+    </div>
+
+    <!-- Bloque inferior: Habilidades y otros -->
+    <div class="bottom-section">
+        <h2>Alimentación</h2>
+        <p>La alimentación de los Necrobiontes se basa principalmente en carne, deboran a otros seres vivos, pero, suele ser más por placer que por supervivencia, pues cuando están con un ser vivo compatible y conectados psíquicamente no necesitan alimentarse.</p>
+        <h2>Características sociales</h2>
+        <p>Los Necrobiontes pueden unirse a un huésped y dependiendo de este pueden tener tres tipos de relaciones, el Necrobionte toma el control sobre el huésped completamente y utiliza su cuerpo para poder alimentarse de otros o incluso alimentarse de su propio cuerpo, tener una relación de control mútuo en la que ambos tienen parte de control sobre el cuerpo pudiendo expulsarlo o pudiendo utilizar las capacidades del Necrobionte o controlarlo totalmente, aunque el Necrobionte cede el control voluntariamente.</p>
+
+        <h2>Tipos de húespedes</h2>
+        <h3>Incompatibles</h3>
+        <p>Cuando un Necrobionte trata de conectarse con un huésped incompatible lo único que puede hacer con él es alimentarse de sus cuerpos directamente.</p>
+        <div class="fotos-div1">
+        <a href="../../Especies alienigenas/Necrobiontes/NecrobionteCC.webp">
+            <img src="../../Especies alienigenas/Necrobiontes/NecrobionteCC.webp" alt="Necrobionte deborando criatura" class="species-image">
+        </a>
+        <figcaption class="texto-fotos">Necrobionte deborando criatura</figcaption>
+        </div>
+
+        <h3>Compatibles esclavizados</h3>
+        <p>Que un huésped sea compatible no implica que el huésped pueda controlar su propio cuerpo, pues hay un tipo de huésped que aunque sea compatible este no es capaz de defenderse de el Necrobionte y acaba cediendo el control absoluto por obligación, lo que lo convierte en prácticamente una marioneta, un títere del Necrobionte.</p>
+        <div class="fotos-div1">
+        <a href="../../Especies alienigenas/Necrobiontes/NecrobionteCriatura2.webp">
+            <img src="../../Especies alienigenas/Necrobiontes/NecrobionteCriatura2.webp" alt="Necrobionte poseyendo criatura" class="species-image">
+        </a>
+        <figcaption class="texto-fotos">Necrobionte poseyendo criatura</figcaption>
+        </div>
+        <h3>Simbiosis perfecta</h3>
+        <p>Hay huéspedes completamente compatibles en las cuales completan una conexión psíquica absoluta la cual no puede ser interrumpida ni alterada por otros seres con ese tipo de habilidades. En este caso el Necrobionte comparte el control del cuerpo con el huésped y en algunos casos el Necribionte puede ceder el control de sus habilidades, convirtiéndose en una especie de equipo o mezcla perfecta, como es el caso de los <!-- WikiLinks --> <a href="Umbrathis.html" class="especie-link" data-tippy-content='<div class="wiki-popup"><img src="../../Especies alienigenas/Umbrathis/Umbrathi.webp"><div><strong>Los Antiguos Reptilianos</strong><p>Una raza conquistadora que posee una raza simbionte con la que se vuelven muy peligrosos por sus grandes habilidades.</p></div></div>'>Umbrathis</a> con los que establecen una conexión tan perfecta que es única y aumenta las habilidades de ambos seres enormemente.</p>
+        <div class="fotos-div1">
+        <a href="../../Especies alienigenas/Umbrathis/UmbrathiArma.webp">
+            <img src="../../Especies alienigenas/Umbrathis/UmbrathiArma.webp" alt="Necrobionte con Umbrathi" class="species-image">
+        </a>
+        <figcaption class="texto-fotos">Necrobionte con Umbrathi</figcaption>
+        </div>
+
+        
+        <h2>Habilidades</h2>
+        <ul>
+            <li>Conexión psíquica</li>
+            <li>Posesión de cuerpos</li>
+            <li>Super curación del huésped</li>
+            <li>Super regeneración</li>
+            <li>Alteración de la composición, densidad y elasticidad</li>
+        </ul>
+        <h2>Inmunidades</h2>
+        <ul>
+            <li>Enfermedades</li>
+            <li>Veneno</li>
+            <li>Radiación</li>
+            <li>Inmunidad al control mental</li>
+        </ul>
+        <div class="container" data-especie="Necrobiontes">
+        <!-- Botón para desplegar/ocultar estadísticas -->
+        <button type="button" class="btn-desplegar-stats" id="btnStats">
+            <span>Ver Estadísticas de la Especie sin Necrosimbiontes</span>
+            <span class="flecha" id="flechaStats">▼</span>
+        </button>
+
+        <!-- Contenedor oculto por defecto mediante la clase 'oculto' -->
+        <div class="stats-container stats-variables oculto" id="panelStats">
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Fuerza</span>
+                    <span class="stat-value" id="val-fuerza">?</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-fuerza" style="--duracion: 1.5s; --desfase: -0.2s"></div>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Agilidad</span>
+                    <span class="stat-value" id="val-agilidad">?</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-agilidad" style="--duracion: 1.1s; --desfase: -0.8s"></div>
+                </div>
+            </div>
+            
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Resistencia</span>
+                    <span class="stat-value" id="val-resistencia">?</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-resistencia" style="--duracion: 2.1s; --desfase: -1.6s"></div>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Velocidad</span>
+                    <span class="stat-value" id="val-velocidad">?</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-velocidad" style="--duracion: 1.3s; --desfase: -1.9s"></div>
+                </div>
+            </div>
+
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Inteligencia</span>
+                    <span class="stat-value" id="val-inteligencia">?</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-inteligencia" style="--duracion: 1.8s; --desfase: -2.7s"></div>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">
+                    <span>Habilidades</span>
+                    <span class="stat-value" id="val-habilidad">?</span>
+                </div>
+                <div class="stat-bar-bg">
+                    <div class="stat-bar-fill" id="bar-habilidad" style="--duracion: 2.4s; --desfase: -3.3s"></div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <!-- Enlace al archivo JavaScript externo (Asegúrate de ajustar la ruta si es necesario) -->
+        <script src="Stats.js"></script>
+        <h2>Nivel de amenaza individual</h2>
+        <div class="contenedor-completo">
+            <div class="bloque-dificultad">
+            <div class="dificultad-barra" id="barra">
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+                <div class="segmento"></div>
+            </div>
+            <span id="texto-dificultad" class="texto-nivel"></span>
+            </div>
+            <img id="icono-dificultad" src="" alt="Icono">
+        </div>
+        <h2>Creencias</h2>
+        <p>Creencias no documentadas.</p>
+        <h2>Jerarquía</h2>
+        <p>Jerarquía inexistente, solo se obedecen a sí mismos, su huésped si tienen simbiosis perfecta y temen a los Necrobiontes más poderosos.</p>
+        <section aria-labelledby="necrobiontes-poderosos">
+            <h2 id="necrobiontes-poderosos">Necrobiontes más poderosos</h2>
+            <div class="necrobionte-destacado">
+                <figure class="necrobionte-destacado__imagen">
+                    <a href="../../Especies alienigenas/Umbrathis/Zhog.webp">
+                        <img src="../../Especies alienigenas/Umbrathis/Zhog.webp" alt="NecroDeath con su portador, Zhog" class="species-image">
+                    </a>
+                    <figcaption>NecroDeath con su portador, Zhog</figcaption>
+                </figure>
+                <div class="necrobionte-destacado__texto">
+                    <h3>La NecroDeath</h3>
+                    <p>Este Necrobionte es sin duda uno de los más poderosos registrados y conocidos de todos los tiempos y el más poderoso de la actualidad, este Necrobionte es capaz de convertirse en un arma tan poderosa que puede atravesar la piel de seres tan resistentes o incluso más resistentes que Dioses, además de que se tiene documentado que en una ocasión resucitó completamente a un ser vivo para utilizar su cuerpo, cosa que ningún otro Necrobionte había logrado jamás, entre sus grandes capacidades se encuentra el haber detenido sin problemas ataques que destruirían a cualquier otro Necrobionte o chocar en combate contra armas de nivel celestial. Actualmente su portador es Zhog, un <!-- WikiLinks --> <a href="Umbrathis.html" class="especie-link" data-tippy-content='<div class="wiki-popup"><img src="../../Especies alienigenas/Umbrathis/Umbrathi.webp"><div><strong>Los Antiguos Reptilianos</strong><p>Una raza conquistadora que posee una raza simbionte con la que se vuelven muy peligrosos por sus grandes habilidades.</p></div></div>'>Umbrathi</a> con el que tiene una compatibilidad perfecta, siendo tan compatibles que parecen un único ser.</p>
+                </div>
+            </div>
+            <div class="necrobionte-destacado">
+                <figure class="necrobionte-destacado__imagen">
+                    <a href="../../Especies alienigenas/Necrobiontes/GigaNecrobionte.webp">
+                        <img src="../../Especies alienigenas/Necrobiontes/GigaNecrobionte.webp" alt="GigaNecrobionte" class="species-image">
+                    </a>
+                    <figcaption>GigaNecrobionte</figcaption>
+                </figure>
+                <div class="necrobionte-destacado__texto">
+                    <h3>Giga Necrobionte</h3>
+                    <p>Este Necrobionte es de un tamaño mayor al del resto de Necrobiontes, el cual puede comprimir su tamaño al de uno normal pero, también puede controlar criaturas de un mayor tamaño que el resto de los Necrobiontes y extenderse más de lo normal, este Necrobionte es más peligroso que el resto porque su gran tamaño le concede la capacidad de enfrentarse a varios seres vivos incluso sin ningún huésped.</p>
+                </div>
+            </div>
+            <div class="necrobionte-destacado">
+                <figure class="necrobionte-destacado__imagen">
+                    <a href="../../Especies alienigenas/Necrobiontes/RedNoc.webp">
+                        <img src="../../Especies alienigenas/Necrobiontes/RedNoc.webp" alt="RedNoc" class="species-image">
+                    </a>
+                    <figcaption>RedNoc</figcaption>
+                </figure>
+                <div class="necrobionte-destacado__texto">
+                    <h3>RedNoc</h3>
+                    <p>Este Necrobionte es uno de los más peligrosos y es muy reconocible, ya que a excepción de el resto de su especie RedNoc es de color rojo en vez de negro, se desconoce el por qué tiene este color pero, existe una teoría. RedNoc es un Necrobionte sanguinario al que le gusta matar y no solo eso, si no que también se alimenta de la sangre pues, es su alimento favorito y por ello se cree que tiene ese color, además, el atributo que ha convertido a este Necrobionte en uno tan peligroso es que contra más mata y más sangre bebe más poderoso se hace, llegando a ser muy superior al del resto de su especie, se desconoce como de poderoso puede llegar a ser.</p>
+                </div>
+            </div>
+        </section>
+        <h2>Historia</h2>
+        <p>lo único que se conoce de los Necrobiontes y su historia es que en un punto de su historia se toparon con la raza más perfecta para ellos, los <!-- WikiLinks --> <a href="Umbrathis.html" class="especie-link" data-tippy-content='<div class="wiki-popup"><img src="../../Especies alienigenas/Umbrathis/Umbrathi.webp"><div><strong>Los Antiguos Reptilianos</strong><p>Una raza conquistadora que posee una raza simbionte con la que se vuelven muy peligrosos por sus grandes habilidades.</p></div></div>'>Umbrathis</a> con los que llegaron a tener una compatibilidad plena y hasta el día de hoy mantienen esa simbiosis tan perfecta que tienen, ayúdandolos en todo lo que necesitan.</p>
+    </div>
+</div>
+
+    <script src="../../components/search.js" data-planetpedia-search></script>
+    <script src="../../components/voiceController.js" data-planetpedia-voice></script>
+  <script src="../../components/backToTop.js" data-planetpedia-back-to-top></script>
+</body>
+<script src="especialidad.js"></script>
+<script src="https://unpkg.com/@popperjs/core@2"></script>
+<script src="https://unpkg.com/tippy.js@6"></script>
+<script src="wikilink.js"></script>
+<script src="dificultadvencer.js"></script>
+<script>
+    // Nivel de dificultad
+    actualizarDificultad(6);
+  </script>
+</html>

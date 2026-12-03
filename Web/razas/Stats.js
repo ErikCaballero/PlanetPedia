@@ -291,6 +291,14 @@ const baseDatosEspecies = {
         inteligencia: 6,
         habilidad: 9
     },
+    Umbrathis: {
+        fuerza: 4,
+        agilidad: 5,
+        resistencia: 6,
+        velocidad: 3,
+        inteligencia: 6,
+        habilidad: 8
+    },
     Brainiacs: {
         fuerza: 1,
         agilidad: 3,
@@ -386,14 +394,14 @@ document.addEventListener("DOMContentLoaded", () => {
     const idEspecie = container.getAttribute("data-especie");
     const datosEspecie = baseDatosEspecies[idEspecie];
 
-    if (btnStats && panelStats && datosEspecie) {
+    if (btnStats && panelStats && (datosEspecie || panelStats.classList.contains("stats-variables"))) {
         btnStats.addEventListener("click", () => {
             // Alternar visibilidad de la sección
             panelStats.classList.toggle("oculto");
             flechaStats.classList.toggle("rotada");
 
             // Cargar y animar solo la primera vez que se abre
-            if (!statsCargadas && !panelStats.classList.contains("oculto")) {
+            if (datosEspecie && !statsCargadas && !panelStats.classList.contains("oculto")) {
                 cargarEstadisticas(datosEspecie);
                 statsCargadas = true;
             }
