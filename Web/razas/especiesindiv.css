@@ -337,6 +337,23 @@
                 margin-bottom: 3px;
             }
 
+            .especie-link[data-tippy-theme~="wiki-red"],
+            .tippy-box[data-theme~="wiki-red"] {
+                --wiki-red-accent: #ff6262;
+            }
+
+            .tippy-box[data-theme~="wiki-red"] {
+                border-color: var(--wiki-red-accent);
+            }
+
+            .tippy-box[data-theme~="wiki-red"] .wiki-popup img {
+                border: 2px solid var(--wiki-red-accent);
+            }
+
+            .tippy-box[data-theme~="wiki-red"] .wiki-popup strong {
+                color: var(--wiki-red-accent);
+            }
+
             .wiki-adicional{
                 display: flex;
                 gap: 10px;
@@ -576,6 +593,9 @@
 
             .especie-link{
                 color: #33ff99;
+            }
+            .especie-link[data-tippy-theme~="wiki-red"] {
+                color: var(--wiki-red-accent);
             }
             .skillLink{
                 text-decoration: none;

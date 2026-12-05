@@ -211,6 +211,14 @@ const baseDatosEspecies = {
         inteligencia: 3,
         habilidad: 1
     },
+    Kravianos: {
+        fuerza: 1,
+        agilidad: 2,
+        resistencia: 3,
+        velocidad: 1,
+        inteligencia: 6,
+        habilidad: 0
+    },
     Legionarios: {
         fuerza: 6,
         agilidad: 7,
